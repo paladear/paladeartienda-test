@@ -2246,7 +2246,7 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=13">
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=14">
 <script>
 /* Temporada navideña. Va ENCENDIDA en el HTML (clase en el body, CSS en el
    head, hero de diciembre en el <source>): asi se pinta navideña desde el
@@ -2260,8 +2260,10 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
     document.documentElement.classList.add('pal-sin-navidad');
     var q=function(){
       var b=document.body;if(b)b.classList.remove('pal-christmas');
-      var f=document.querySelector('.min-home-hero picture source[data-pal-original]');
-      if(f)f.setAttribute('srcset',f.getAttribute('data-pal-original'));
+      document.querySelectorAll('.min-home-hero picture [data-pal-original]').forEach(function(el){
+        var o=el.getAttribute('data-pal-original');
+        if(el.tagName==='SOURCE')el.setAttribute('srcset',o); else el.setAttribute('src',o);
+      });
       var l=document.getElementById('palXmasCss');if(l)l.remove();
     };
     if(document.body)q();else document.addEventListener('DOMContentLoaded',q,{once:true});
@@ -3241,7 +3243,7 @@ body.min-redesign.hv-home .min-home-hero>picture img{object-fit:cover;object-pos
   <section class="min-home-hero" aria-label="Descubrí el placer de Paladear">
     <picture>
       <source media="(max-width:767px)" srcset="seasonal/christmas/hero-navidad.webp?v=3" data-pal-original="home-hero-minorista-mobile-v12.webp">
-      <img src="home-hero-minorista-desktop-v6.webp" alt="Selección de productos naturales Paladear" fetchpriority="high" decoding="async">
+      <img src="seasonal/christmas/hero-navidad-desktop.webp?v=1" data-pal-original="home-hero-minorista-desktop-v6.webp" alt="Mesa navideña con productos Paladear: bolsa, frutos secos y bolitas de Navidad" fetchpriority="high" decoding="async">
     </picture>
     <div class="min-home-hero-copy">
       <h1><span class="hero-may">Descubrí el</span><span class="hero-may">placer de</span><span class="min-brand-line"><i class="min-brand-word" aria-hidden="true"></i><b class="min-brand-punto" aria-hidden="true">.</b><i class="min-visually-hidden">Paladear.</i></span></h1>
