@@ -40,7 +40,7 @@
 .pal-christmas .bnav button[data-b="ofertas"]>img{visibility:hidden}
 .pal-christmas .bnav button[data-b="ofertas"]::after{content:'';position:absolute;
   pointer-events:none;user-select:none;
-  width:27px;height:27px;top:7px;left:50%;transform:translateX(-50%);
+  width:28px;height:28px;top:7px;left:50%;transform:translateX(-50%);
   background:url('icono-regalo.svg') center/contain no-repeat}
 
 @media(max-width:767px){
