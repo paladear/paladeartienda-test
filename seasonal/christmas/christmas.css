@@ -70,10 +70,15 @@
   .pal-christmas.hv-home .min-home-hero-copy h1{font-size:clamp(26px,7.4vw,31px)!important}
 }
 @media(min-width:768px){
-  .pal-christmas .header .logo-wrap{z-index:10}
+  .pal-christmas .header .logo-wrap{z-index:10;overflow:visible!important}
+  /* En escritorio el logo esta a 12px del borde y el gorro sobresale 24px:
+     arrancaba en y=-12 y se cortaba contra el borde de la pantalla. A 26px
+     entra entero. Lleva body + .min-redesign porque
+     `body.min-redesign.hv-home .header .logo-wrap` le ganaba en especificidad. */
+  body.pal-christmas.min-redesign .header .logo-wrap{top:26px!important}
 }
 @media(min-width:1024px){
   .pal-christmas.hv-home .header{height:112px;min-height:112px}
   .pal-christmas.hv-home .header-inner{min-height:112px;padding-top:26px!important}
-  .pal-christmas.hv-home .header .logo-wrap{top:30px}
+  body.pal-christmas.min-redesign .header .logo-wrap{top:30px!important}
 }
