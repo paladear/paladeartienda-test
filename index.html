@@ -9206,7 +9206,8 @@ function coEnviar() {
       lines += '\nSubtotal: $' + fmt(tot) + '\n🎄 Descuento navideño ' + _nav.pct + '%: −$' + fmt(_nav.desc);
       tot -= _nav.desc; _lblProd = 'Productos con descuento';
     } else if (_nav) {
-      _flags += '\n\n🎁 *Premio navideño: ' + _nav.msg + '*';
+      _flags += '\n\n🎁 *Premio navideño: ' + _nav.msg + '*' +
+                '\n_(Regalo sin cargo: lo agregamos al armar el pedido, no cambia el total)_';
     }
     // Con envio a cobrar el mensaje va desglosado, asi el total que se lee es
     // el que se cobra. Sin cargo o a coordinar, se aclara en un renglon.
