@@ -8680,9 +8680,9 @@ function _coTotalPedido(){
 // Juego navideno de cartas (seasonal/christmas/juego-cartas.js). El premio sale
 // del total de productos; el envio sin cargo se sigue mirando sobre ese total,
 // antes del descuento.
-// El nivel se mide a precio de lista 1, igual que el precio por volumen de $80.000.
-function _coTotalLista1(){ return cart.reduce(function(a,i){ return a+_itemMin(i); }, 0); }
-function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coTotalLista1(), _coTotalPedido()) : null; }
+// El nivel se mide con el total que el cliente ve en el checkout (lo que paga): si
+// saca productos y queda debajo del minimo, el premio deja de valer.
+function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coTotalPedido()) : null; }
 window._coRefrescarNavidad = function(){ _coRenderSummary(); _coRenderEnvio(); };
 
 /* costo: 0 sin cargo | >0 lo que se cobra | null no se puede calcular todavia
@@ -8906,7 +8906,7 @@ function abrirCheckout(venta) {
   _coAutocompletar();
   _coBuildDirOpts();
   _coNombreCompacto();
-  if (window.palJuego) palJuego.alAbrirCheckout(_coVenta, _coTotalLista1(), _coTotalPedido());
+  if (window.palJuego) palJuego.alAbrirCheckout(_coVenta, _coTotalPedido());
   if (!history.state || history.state.view !== 'checkout') {
     _palPushOverlay('checkout');
   }
