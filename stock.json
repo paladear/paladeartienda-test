@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-11-30T15:59:29",
+ "actualizado": "2026-11-30T16:20:19",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
@@ -157,7 +157,7 @@
    "precio_minorista": 16620.0,
    "precio_mayorista": 13100.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 8.0
   },
   {
    "articulo": "1009",
@@ -526,7 +526,7 @@
    "precio_minorista": 39600.0,
    "precio_mayorista": 34800.0,
    "disponible": "si",
-   "cantidad": 7.005
+   "cantidad": 17.005
   },
   {
    "articulo": "2001",
@@ -805,7 +805,7 @@
    "precio_minorista": 4100.0,
    "precio_mayorista": 3280.0,
    "disponible": "si",
-   "cantidad": 5.91
+   "cantidad": 10.91
   },
   {
    "articulo": "1141",
@@ -958,7 +958,7 @@
    "precio_minorista": 9440.0,
    "precio_mayorista": 8320.0,
    "disponible": "si",
-   "cantidad": 1.29
+   "cantidad": 6.29
   },
   {
    "articulo": "5042",
@@ -985,7 +985,7 @@
    "precio_minorista": 4120.0,
    "precio_mayorista": 3230.0,
    "disponible": "si",
-   "cantidad": 2.76
+   "cantidad": 5.76
   },
   {
    "articulo": "2463",
@@ -1147,7 +1147,7 @@
    "precio_minorista": 17630.0,
    "precio_mayorista": 14150.0,
    "disponible": "si",
-   "cantidad": 1.15
+   "cantidad": 2.15
   },
   {
    "articulo": "1176",
@@ -1255,7 +1255,7 @@
    "precio_minorista": 13870.0,
    "precio_mayorista": 11150.0,
    "disponible": "si",
-   "cantidad": 0.835
+   "cantidad": 1.835
   },
   {
    "articulo": "2038",
@@ -1849,7 +1849,7 @@
    "precio_minorista": 6670.0,
    "precio_mayorista": 5360.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 6.0
   },
   {
    "articulo": "1253",
@@ -2236,7 +2236,7 @@
    "precio_minorista": 9640.0,
    "precio_mayorista": 7760.0,
    "disponible": "si",
-   "cantidad": 2.53
+   "cantidad": 5.53
   },
   {
    "articulo": "1290",
@@ -2245,7 +2245,7 @@
    "precio_minorista": 16030.0,
    "precio_mayorista": 12820.0,
    "disponible": "si",
-   "cantidad": 2.345
+   "cantidad": 9.845
   },
   {
    "articulo": "5022",
@@ -2326,7 +2326,7 @@
    "precio_minorista": 8160.0,
    "precio_mayorista": 6530.0,
    "disponible": "si",
-   "cantidad": 3.545
+   "cantidad": 5.545
   },
   {
    "articulo": "1291",
@@ -3100,7 +3100,7 @@
    "precio_minorista": 19230.0,
    "precio_mayorista": 15430.0,
    "disponible": "si",
-   "cantidad": 5.455
+   "cantidad": 10.455
   },
   {
    "articulo": "2057",
@@ -3406,7 +3406,7 @@
    "precio_minorista": 4990.0,
    "precio_mayorista": 3990.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 27.0
   },
   {
    "articulo": "2287",
@@ -3487,7 +3487,7 @@
    "precio_minorista": 24140.0,
    "precio_mayorista": 19340.0,
    "disponible": "si",
-   "cantidad": 9.88
+   "cantidad": 19.88
   },
   {
    "articulo": "1426",
@@ -3676,7 +3676,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 7.025
+   "cantidad": 17.025
   },
   {
    "articulo": "1445",
@@ -3685,7 +3685,7 @@
    "precio_minorista": 19940.0,
    "precio_mayorista": 16310.0,
    "disponible": "si",
-   "cantidad": 8.61
+   "cantidad": 18.61
   },
   {
    "articulo": "4453",
@@ -3757,7 +3757,7 @@
    "precio_minorista": 11390.0,
    "precio_mayorista": 9110.0,
    "disponible": "si",
-   "cantidad": 1.985
+   "cantidad": 3.985
   },
   {
    "articulo": "2372",
@@ -3784,7 +3784,7 @@
    "precio_minorista": 4620.0,
    "precio_mayorista": 3700.0,
    "disponible": "si",
-   "cantidad": 3.335
+   "cantidad": 8.335
   },
   {
    "articulo": "5037",
@@ -3817,10 +3817,10 @@
    "articulo": "4456",
    "nombre": "PASAS MOROCHA JUMBO X KG",
    "rubro": "DESHIDRATADOS",
-   "precio_minorista": 7770.0,
-   "precio_mayorista": 7320.0,
+   "precio_minorista": 8190.0,
+   "precio_mayorista": 7190.0,
    "disponible": "si",
-   "cantidad": 5.67
+   "cantidad": 15.67
   },
   {
    "articulo": "1955",
@@ -3955,7 +3955,7 @@
    "precio_minorista": 21090.0,
    "precio_mayorista": 16870.0,
    "disponible": "si",
-   "cantidad": 4.015
+   "cantidad": 9.015
   },
   {
    "articulo": "1489",
@@ -4108,7 +4108,7 @@
    "precio_minorista": 47030.0,
    "precio_mayorista": 38480.0,
    "disponible": "si",
-   "cantidad": 4.935
+   "cantidad": 14.935
   },
   {
    "articulo": "2369",
@@ -5170,7 +5170,7 @@
    "precio_minorista": 6030.0,
    "precio_mayorista": 4870.0,
    "disponible": "si",
-   "cantidad": 0.075
+   "cantidad": 10.075
   },
   {
    "articulo": "1636",
@@ -5179,7 +5179,7 @@
    "precio_minorista": 5960.0,
    "precio_mayorista": 4780.0,
    "disponible": "si",
-   "cantidad": 0.915
+   "cantidad": 5.915
   },
   {
    "articulo": "5083",
@@ -5305,7 +5305,7 @@
    "precio_minorista": 1710.0,
    "precio_mayorista": 1340.0,
    "disponible": "si",
-   "cantidad": 1.0
+   "cantidad": 7.0
   },
   {
    "articulo": "1638",
