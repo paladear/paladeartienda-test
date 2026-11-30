@@ -2247,6 +2247,8 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
 }
 </style>
 <link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=17">
+<link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=1">
+<script src="seasonal/christmas/juego-cartas.js?v=1" defer></script>
 <script>
 /* Temporada navideña. Va ENCENDIDA en el HTML (clase en el body, CSS en el
    head, hero de diciembre en el <source>): asi se pinta navideña desde el
@@ -8675,6 +8677,14 @@ function _coTotalPedido(){
   return cart.reduce(function(a,i){ return a+(esMay ? _itemMay(i) : _itemMinConOferta(i)); }, 0);
 }
 
+// Juego navideno de cartas (seasonal/christmas/juego-cartas.js). El premio sale
+// del total de productos; el envio sin cargo se sigue mirando sobre ese total,
+// antes del descuento.
+// El nivel se mide a precio de lista 1, igual que el precio por volumen de $80.000.
+function _coTotalLista1(){ return cart.reduce(function(a,i){ return a+_itemMin(i); }, 0); }
+function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coTotalLista1(), _coTotalPedido()) : null; }
+window._coRefrescarNavidad = function(){ _coRenderSummary(); _coRenderEnvio(); };
+
 /* costo: 0 sin cargo | >0 lo que se cobra | null no se puede calcular todavia
    (falta la localidad) o es fuera del Gran Mendoza y se arregla por chat. */
 function _coEnvioCalc(loc, prov, total){
@@ -8705,6 +8715,13 @@ function _coRenderEnvio(){
   var tot = _coTotalPedido();
   var e = _coEnvioActual();
   var filas = '<div class="co-env-row"><span>Productos</span><b>$' + fmt(tot) + '</b></div>';
+  var _nav = _coNavidad();
+  if (_nav && _nav.desc) {
+    filas += '<div class="co-env-row co-env-nav"><span>🎄 Descuento navideño ' + _nav.pct + '%</span><b>−$' + fmt(_nav.desc) + '</b></div>';
+    tot -= _nav.desc;
+  } else if (_nav) {
+    filas += '<div class="co-env-row co-env-nav"><span>🎁 Premio navideño</span><b>' + _nav.corto + '</b></div>';
+  }
   var nota = '';
 
   if (e.zona === '') {
@@ -8889,6 +8906,7 @@ function abrirCheckout(venta) {
   _coAutocompletar();
   _coBuildDirOpts();
   _coNombreCompacto();
+  if (window.palJuego) palJuego.alAbrirCheckout(_coVenta, _coTotalLista1(), _coTotalPedido());
   if (!history.state || history.state.view !== 'checkout') {
     _palPushOverlay('checkout');
   }
@@ -8921,7 +8939,8 @@ function _coBack() {
 window._coBack = _coBack;
 
 function _coRenderSummary() {
-  var total = _coTotalPedido();
+  var _nav = _coNavidad();
+  var total = _coTotalPedido() - (_nav ? _nav.desc : 0);
   var count = cart.length;
   // Si el envio ya se puede calcular, el encabezado muestra el total con envio:
   // lo que realmente se va a pagar.
@@ -8930,7 +8949,8 @@ function _coRenderSummary() {
     ? 'Con env\u00edo: <b>$' + fmt(total + e.costo) + '</b>'
     : 'Total: <b>$' + fmt(total) + '</b>';
   document.getElementById('coSummary').innerHTML =
-    '<span>' + count + ' producto' + (count !== 1 ? 's' : '') + '</span>' +
+    '<span>' + count + ' producto' + (count !== 1 ? 's' : '') +
+      (_nav ? '<span class="co-nav-chip">🎁 ' + _nav.corto + '</span>' : '') + '</span>' +
     '<span>' + der + '</span>';
 }
 
@@ -9180,14 +9200,22 @@ function coEnviar() {
     });
     var huboOferta = !esMay && cart.some(function(it){ return _ofertaDeItem(it)>0; });
     var _flags = (esMay?'\n_(Descuento por volumen aplicado)_':'') + (huboOferta?'\n_(Ofertas del mes aplicadas)_':'');
+    // Juego navideno: el descuento ganado va desglosado; el regalo, en un renglon aparte.
+    var _nav = _coNavidad(), _lblProd = 'Productos';
+    if (_nav && _nav.desc) {
+      lines += '\nSubtotal: $' + fmt(tot) + '\n🎄 Descuento navideño ' + _nav.pct + '%: −$' + fmt(_nav.desc);
+      tot -= _nav.desc; _lblProd = 'Productos con descuento';
+    } else if (_nav) {
+      _flags += '\n\n🎁 *Premio navideño: ' + _nav.msg + '*';
+    }
     // Con envio a cobrar el mensaje va desglosado, asi el total que se lee es
     // el que se cobra. Sin cargo o a coordinar, se aclara en un renglon.
     if (_envio && _envio.costo > 0) {
-      lines += '\nProductos: $' + fmt(tot) +
+      lines += '\n' + _lblProd + ': $' + fmt(tot) +
                '\n\ud83d\ude9a Env\u00edo: $' + fmt(_envio.costo) +
                '\n*TOTAL A PAGAR: $' + fmt(tot + _envio.costo) + '*' + _flags;
     } else if (_envio && _envio.costo === null) {
-      lines += '\n*Productos: $' + fmt(tot) + '*' +
+      lines += '\n*' + _lblProd + ': $' + fmt(tot) + '*' +
                '\n\ud83d\ude9a Env\u00edo: a coordinar por WhatsApp' + _flags;
     } else if (_envio) {
       lines += '\n*TOTAL: $' + fmt(tot) + '*\n\ud83d\ude9a Env\u00edo: sin cargo' + _flags;
@@ -9228,6 +9256,8 @@ function coEnviar() {
 
   // Limpiar el carrito (el pedido quedó guardado en "último pedido")
   cart=[]; updateCartCount(); try{localStorage.removeItem(_LS('paladear_cart_v2'));}catch(e){}
+  // La jugada navidena era de este pedido: el proximo vuelve a jugar.
+  if (window.palJuego) palJuego.limpiar();
 
   cerrarCheckout();
   _track('pedido_enviado');

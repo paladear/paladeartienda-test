@@ -31,7 +31,7 @@
 // de la de pruebas y su propia página nunca entraba por la regla de red primero.
 const BASE = new URL('./', self.location).pathname;
 const CACHE_PREFIX = 'paladear-min-';
-const CACHE_VERSION = CACHE_PREFIX + BASE.replace(/\//g, '') + '-v32';
+const CACHE_VERSION = CACHE_PREFIX + BASE.replace(/\//g, '') + '-v33';
 
 const SHELL_FILES = [
   'android-chrome-192x192.png',
@@ -129,7 +129,7 @@ self.addEventListener('fetch', event => {
   // caerian en stale-while-revalidate y un visitante que vuelve veria los
   // precios de la carga anterior. Con la red primero, siempre ve los de hoy;
   // el cache queda solo como respaldo para cuando no hay conexion.
-  const _esDato = /\/(precios-min|info-min|precios-may|info-may|stock)\.csv$|\/(catalog-min|pendientes|catalogo-panel)\.json$/.test(_path);
+  const _esDato = /\/(precios-min|info-min|precios-may|info-may|stock)\.csv$|\/(catalog-min|pendientes|catalogo-panel|juego-cartas)\.json$/.test(_path);
 
   if (_esPagina || _esDato) {
     event.respondWith(
