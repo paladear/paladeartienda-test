@@ -47,6 +47,12 @@
    reparten las columnas en cada breakpoint. */
 body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 
+/* Al tutorial se le cambia el id para pausarlo (ver el script del popup), pero
+   su `display:none` vive en `#tutbOverlay{...}`: con el id cambiado esa regla
+   deja de alcanzarlo y el bloque aparecia suelto al final de la pagina.
+   Por eso hay que ocultarlo tambien por el id nuevo. */
+#tutbOverlay-pausa-navidad{display:none!important}
+
 /* ── REGALO EN EL BOTON PRODUCTOS ────────────────────────────────────
    Antes estaba en Ofertas; como ese boton se va este mes, el regalo pasa a
    Productos, en la barra de abajo y en las pestanas de escritorio.
