@@ -1,12 +1,20 @@
 {
   "resumen": {
-    "nuevos": 0,
+    "nuevos": 1,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
     "fuera_catalogo": 59
   },
-  "nuevos": [],
+  "nuevos": [
+    {
+      "numero": "5098",
+      "nombre": "NACHOS- ORALE 360GR",
+      "rubro": "SNACK",
+      "precio": 6990,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    }
+  ],
   "renombrados": [
     {
       "numero": "2265",
