@@ -103,6 +103,10 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
      regla que le fija la altura al hero y, sin esto, la caja queda mas alta que
      la proporcion, la foto se recorta con cover y la crema sube hasta el boton. */
   body.pal-christmas.min-redesign.hv-home .min-home-hero{aspect-ratio:16/9!important;height:auto!important}
+  /* En la foto de diciembre la onda crema arranca al 80,2% del alto, y el bloque
+     de texto terminaba al 88,3%: el boton "Ver productos" quedaba sobre la crema.
+     Subirlo a 16,4% lo deja entero sobre el azul. Medido, no a ojo. */
+  body.pal-christmas.min-redesign.hv-home .min-home-hero-copy{top:16.4%!important}
   .pal-christmas .header .logo-wrap{z-index:10;overflow:visible!important}
   /* En escritorio el logo esta a 12px del borde y el gorro sobresale 24px:
      arrancaba en y=-12 y se cortaba contra el borde de la pantalla. A 26px
