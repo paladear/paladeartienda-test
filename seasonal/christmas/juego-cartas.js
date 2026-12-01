@@ -264,17 +264,6 @@
       pos(otras[0], 4 - (cw - ancho) / 2, cy + ch * 0.12, -8, chico, 0.55);
       pos(otras[1], W - 4 - ancho - (cw - ancho) / 2, cy + ch * 0.12, 8, chico, 0.55);
       otras.forEach(function (o) { o.classList.add('pj-apagada'); o.style.zIndex = 1; });
-      /* 'Segui participando' ya no le toca a nadie (peso 0 en juego-cartas.json),
-         pero se sigue viendo: una de cada dos veces se da vuelta una de las
-         cartas que quedaron, para que se note que estaba ahi. */
-      if (Math.random() < 0.5) {
-        var muestra = otras[Math.floor(Math.random() * otras.length)];
-        var cara = muestra && muestra.querySelector('.pj-frente img');
-        if (cara) {
-          cara.src = img(PREMIOS.segui.img);
-          setTimeout(function () { muestra.classList.add('pj-girada'); }, 900);
-        }
-      }
       c.style.zIndex = 9;
       c.classList.add('pj-elegida');
       pos(c, cx, cy - ch * 0.06, 0, 1.12, 0.35);
@@ -299,6 +288,10 @@
       // las otras dos muestran lo que tenian
       await esperar(700);
       var resto = pool.filter(function (x) { return x !== k; }).sort(function () { return Math.random() - 0.5; });
+      /* 'Segui participando' ya no le toca a ningun cliente (peso 0 en
+         juego-cartas.json), pero la carta se sigue viendo: la mitad de las
+         veces ocupa uno de los dos lugares que quedaron. */
+      if (Math.random() < 0.5) resto[Math.floor(Math.random() * 2)] = 'segui';
       otras.forEach(function (o, i) {
         o.querySelector('.pj-frente img').src = img(PREMIOS[resto[i % resto.length] || 'segui'].img);
         setTimeout(function () { o.classList.add('pj-girada'); }, i * 220);
