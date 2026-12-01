@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-01T13:26:34",
+ "actualizado": "2026-12-01T13:44:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
- "sin_stock": 58,
+ "sin_stock": 57,
  "items": [
   {
    "articulo": "2265",
@@ -715,7 +715,7 @@
    "precio_minorista": 26570.0,
    "precio_mayorista": 23350.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2010",
@@ -1579,7 +1579,7 @@
    "precio_minorista": 24420.0,
    "precio_mayorista": 21460.0,
    "disponible": "si",
-   "cantidad": 1.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2114",
@@ -2632,7 +2632,7 @@
    "precio_minorista": 19590.0,
    "precio_mayorista": 15670.0,
    "disponible": "si",
-   "cantidad": 1.595
+   "cantidad": 1.495
   },
   {
    "articulo": "2233",
@@ -3127,7 +3127,7 @@
    "precio_minorista": 26570.0,
    "precio_mayorista": 23350.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2112",
@@ -3145,7 +3145,7 @@
    "precio_minorista": 26570.0,
    "precio_mayorista": 23350.0,
    "disponible": "si",
-   "cantidad": 1.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2116",
@@ -3442,7 +3442,7 @@
    "precio_minorista": 58700.0,
    "precio_mayorista": 46960.0,
    "disponible": "si",
-   "cantidad": 1.25
+   "cantidad": 1.15
   },
   {
    "articulo": "1415",
@@ -4476,8 +4476,8 @@
    "rubro": "SUPLEMENTOS",
    "precio_minorista": 26570.0,
    "precio_mayorista": 22870.0,
-   "disponible": "no",
-   "cantidad": -1.0
+   "disponible": "si",
+   "cantidad": 1.0
   },
   {
    "articulo": "2295",
