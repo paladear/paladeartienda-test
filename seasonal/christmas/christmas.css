@@ -41,6 +41,11 @@
    descuento. Esto es solo para los botones. */
 .pal-christmas .bnav button[data-b="ofertas"],
 .pal-christmas #tabOfertas{display:none!important}
+/* La barra es un grid de 5 columnas fijas: al esconder Ofertas quedaba la
+   quinta vacia y un hueco de 76px a la derecha. Con 4 botones, 4 columnas.
+   Lleva `body` para ganarle a las tres reglas `.min-redesign .bnav` que
+   reparten las columnas en cada breakpoint. */
+body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 
 /* ── REGALO EN EL BOTON PRODUCTOS ────────────────────────────────────
    Antes estaba en Ofertas; como ese boton se va este mes, el regalo pasa a
