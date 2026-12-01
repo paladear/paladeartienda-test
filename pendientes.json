@@ -1,12 +1,19 @@
 {
   "resumen": {
-    "nuevos": 2,
+    "nuevos": 3,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
     "fuera_catalogo": 59
   },
   "nuevos": [
+    {
+      "numero": "5100",
+      "nombre": "ACEITE DE CANNABIS EN GOTAS- 30ml",
+      "rubro": "SUPLEMENTOS",
+      "precio": 21780,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    },
     {
       "numero": "5098",
       "nombre": "NACHOS- ORALE 360GR",
