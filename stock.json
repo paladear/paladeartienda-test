@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-01T16:41:26",
+ "actualizado": "2026-12-01T17:02:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
@@ -2065,7 +2065,7 @@
    "precio_minorista": 4250.0,
    "precio_mayorista": 3630.0,
    "disponible": "si",
-   "cantidad": 25.0
+   "cantidad": 24.0
   },
   {
    "articulo": "2280",
@@ -2074,7 +2074,7 @@
    "precio_minorista": 15500.0,
    "precio_mayorista": 14000.0,
    "disponible": "si",
-   "cantidad": 1.65
+   "cantidad": 1.48
   },
   {
    "articulo": "2111",
@@ -2683,8 +2683,8 @@
    "articulo": "2459",
    "nombre": "KOMBUCHA EYWA 354 ml",
    "rubro": "BEBIDAS",
-   "precio_minorista": 5450.0,
-   "precio_mayorista": 4750.0,
+   "precio_minorista": 6320.0,
+   "precio_mayorista": 5510.0,
    "disponible": "no",
    "cantidad": 0.0
   },
@@ -3745,8 +3745,8 @@
    "articulo": "2189",
    "nombre": "OMEGA 3-SYNERGY 60 cap",
    "rubro": "SUPLEMENTOS",
-   "precio_minorista": 31120.0,
-   "precio_mayorista": 29120.0,
+   "precio_minorista": 31210.0,
+   "precio_mayorista": 29190.0,
    "disponible": "si",
    "cantidad": 1.0
   },
@@ -3919,7 +3919,7 @@
    "precio_minorista": 22500.0,
    "precio_mayorista": 21500.0,
    "disponible": "si",
-   "cantidad": 2.3
+   "cantidad": 2.16
   },
   {
    "articulo": "2397",
@@ -5170,7 +5170,7 @@
    "precio_minorista": 6030.0,
    "precio_mayorista": 4870.0,
    "disponible": "si",
-   "cantidad": 7.005
+   "cantidad": 6.655
   },
   {
    "articulo": "1636",
