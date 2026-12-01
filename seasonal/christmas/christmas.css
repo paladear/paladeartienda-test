@@ -34,14 +34,25 @@
    quedarian como un aro traslucido alrededor del logo. */
 .pal-christmas .header .logo-wrap{background:none!important;border:0!important;box-shadow:none!important}
 
-/* El regalo reemplaza al icono de Ofertas. Va plano y con los mismos azules
-   (#2f668e / #79a9c8) que el resto de la barra: la foto del regalo desentonaba
-   porque era la unica a color. */
-.pal-christmas .bnav button[data-b="ofertas"]>img{visibility:hidden}
-.pal-christmas .bnav button[data-b="ofertas"]::after{content:'';position:absolute;
-  pointer-events:none;user-select:none;
-  width:28px;height:28px;top:7px;left:50%;transform:translateX(-50%);
-  background:url('icono-regalo.svg') center/contain no-repeat}
+/* ── DICIEMBRE SIN OFERTAS ───────────────────────────────────────────
+   Este mes no hay ofertas, asi que se esconden las dos entradas a esa seccion.
+   El bloque del home se oculta solo: hvRenderOfertas() hace
+   `if(!of.length){ box.style.display='none' }` cuando ningun producto tiene
+   descuento. Esto es solo para los botones. */
+.pal-christmas .bnav button[data-b="ofertas"],
+.pal-christmas #tabOfertas{display:none!important}
+
+/* ── REGALO EN EL BOTON PRODUCTOS ────────────────────────────────────
+   Antes estaba en Ofertas; como ese boton se va este mes, el regalo pasa a
+   Productos, en la barra de abajo y en las pestanas de escritorio.
+   Se cambia el `content` del <img> que ya esta, en vez de dibujar un
+   pseudo-elemento encima: asi hereda la caja, el tamano y la alineacion
+   exactos del icono original y queda calzado con los vecinos sin numeros
+   magicos. El svg es plano y usa los mismos azules que el resto (#2f668e /
+   #79a9c8); la foto del regalo desentonaba porque era la unica a color. */
+.pal-christmas .bnav button[data-b="minorista"]>img,
+.pal-christmas #tabMinorista>img.may-tab-icon{
+  content:url('icono-regalo.svg');object-fit:contain}
 
 @media(max-width:767px){
   /* La foto se recorto a 941x1528: el hero oficial deja 27px de crema plano
