@@ -1,6 +1,6 @@
 {
   "resumen": {
-    "nuevos": 1,
+    "nuevos": 2,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
@@ -12,6 +12,13 @@
       "nombre": "NACHOS- ORALE 360GR",
       "rubro": "SNACK",
       "precio": 6990,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    },
+    {
+      "numero": "5099",
+      "nombre": "SALSA PICANTE- CALACA 170gr",
+      "rubro": "LINEA GOURMET",
+      "precio": 8750,
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
