@@ -1,11 +1,11 @@
 {
-  "_ayuda": "Juego navideno de cartas del checkout minorista. probA: compras de mas de minimoA y menos de minimoB (descuento en la misma compra). probB: compras desde minimoB (regalos). Los numeros son pesos relativos (no hace falta que sumen 100). Con vinosRestantes en 0 el vino deja de salir. Con activo en false el juego no aparece. desde/hasta: fechas AAAA-MM-DD opcionales.",
+  "_ayuda": "Juego navideno de cartas del checkout minorista. probA: compras de mas de minimoA y menos de minimoB (descuento en la misma compra). probB: compras desde minimoB (regalos). Los numeros son pesos relativos (no hace falta que sumen 100). Con vinosRestantes en 0 el vino deja de salir. Con activo en false el juego no aparece. desde/hasta: fechas AAAA-MM-DD opcionales. OJO: 'segui' va en 0 a proposito — nunca le toca a un cliente, pero la carta se sigue mostrando de vez en cuando entre las que no se eligieron.",
   "activo": true,
   "desde": "",
   "hasta": "2026-12-31",
   "minimoA": 40000,
   "minimoB": 80000,
-  "probA": { "d5": 40, "d10": 25, "d15": 10, "segui": 25 },
-  "probB": { "vino": 35, "caja": 20, "vale": 10, "segui": 35 },
+  "probA": { "d5": 40, "d10": 25, "d15": 10, "segui": 0 },
+  "probB": { "vino": 35, "caja": 20, "vale": 10, "segui": 0 },
   "vinosRestantes": 18
 }
