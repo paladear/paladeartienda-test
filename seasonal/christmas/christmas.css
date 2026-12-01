@@ -57,7 +57,7 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
    #79a9c8); la foto del regalo desentonaba porque era la unica a color. */
 .pal-christmas .bnav button[data-b="minorista"]>img,
 .pal-christmas #tabMinorista>img.may-tab-icon{
-  content:url('icono-regalo.svg');object-fit:contain}
+  content:url('icono-regalo.svg?v=2');object-fit:contain}
 
 @media(max-width:767px){
   /* La foto se recorto a 941x1528: el hero oficial deja 27px de crema plano
