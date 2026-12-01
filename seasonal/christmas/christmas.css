@@ -98,7 +98,10 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
 @media(min-width:768px){
   /* El hero de escritorio nuevo es 2:1 y el hueco venia en 16/9: con la
      proporcion vieja la foto se recortaba por arriba y por abajo. */
-  body.pal-christmas.min-redesign.hv-home .min-home-hero{aspect-ratio:2/1!important}
+  /* El aspect-ratio solo no alcanza: hay una regla que le fija el height al
+     hero y la caja quedaba en 1,59 en vez de 2,00 (la foto se recortaba).
+     Con height:auto manda la proporcion. */
+  body.pal-christmas.min-redesign.hv-home .min-home-hero{aspect-ratio:2/1!important;height:auto!important}
   .pal-christmas .header .logo-wrap{z-index:10;overflow:visible!important}
   /* En escritorio el logo esta a 12px del borde y el gorro sobresale 24px:
      arrancaba en y=-12 y se cortaba contra el borde de la pantalla. A 26px
