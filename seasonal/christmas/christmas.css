@@ -98,10 +98,11 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
 @media(min-width:768px){
   /* El hero de escritorio nuevo es 2:1 y el hueco venia en 16/9: con la
      proporcion vieja la foto se recortaba por arriba y por abajo. */
-  /* El hero de escritorio volvio a 16:9 (1672x941), la misma proporcion que el
-     oficial, para que el boton "Ver productos" caiga sobre el azul y no sobre
-     la crema. Al ser la proporcion de siempre, no hace falta forzar nada: sin
-     esta regla el hueco ya es 16/9. */
+  /* El hero de escritorio es 16:9 (1672x941) para que el boton "Ver productos"
+     caiga sobre el azul y no sobre la crema. Hace falta el height:auto: hay una
+     regla que le fija la altura al hero y, sin esto, la caja queda mas alta que
+     la proporcion, la foto se recorta con cover y la crema sube hasta el boton. */
+  body.pal-christmas.min-redesign.hv-home .min-home-hero{aspect-ratio:16/9!important;height:auto!important}
   .pal-christmas .header .logo-wrap{z-index:10;overflow:visible!important}
   /* En escritorio el logo esta a 12px del borde y el gorro sobresale 24px:
      arrancaba en y=-12 y se cortaba contra el borde de la pantalla. A 26px
