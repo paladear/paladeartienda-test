@@ -46,7 +46,17 @@
   };
 
   var CLAVE = (typeof window._LS === 'function') ? window._LS('pal_navidad_cartas_v1') : 'pal_navidad_cartas_v1';
-  var img = function (n) { return CARPETA + 'cartas/' + n + '.webp?v=2'; };
+
+  /* El reverso es lo primero que se ve y va en las TRES cartas: si se pide
+     recien al abrir el juego, la mesa aparece un instante en blanco. Se baja
+     apenas carga la pagina (en segundo plano, sin frenar nada) y se guarda la
+     promesa para poder esperarla antes de mostrar la mesa. */
+  var dorsoListo = new Promise(function (ok) {
+    var i = new Image();
+    i.onload = i.onerror = function () { ok(); };
+    i.src = CARPETA + 'cartas/reverso.webp?v=3';
+  });
+  var img = function (n) { return CARPETA + 'cartas/' + n + '.webp?v=' + (n === 'reverso' ? '3' : '2'); };
   var fmt = function (n) { return Math.round(n).toLocaleString('es-AR'); };
   var lento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var esperar = function (ms) { return new Promise(function (r) { setTimeout(r, lento ? Math.min(ms, 120) : ms); }); };
@@ -124,7 +134,10 @@
     if (abierto) return;
     abierto = true;
     var pool = Object.keys(pesos(nv)).filter(function (k) { return pesos(nv)[k] > 0; });
-    pool.concat(['reverso']).forEach(function (k) { new Image().src = img(k === 'reverso' ? k : PREMIOS[k].img); });
+    /* Los premios se bajan en segundo plano; el reverso ya viene pedido desde
+       que cargo la pagina. 'segui' se suma aparte porque ya no se sortea pero
+       igual se muestra en alguna de las cartas que no se eligieron. */
+    pool.concat(['segui']).forEach(function (k) { if (PREMIOS[k]) new Image().src = img(PREMIOS[k].img); });
 
     var antes = leer().A, perdes = nv === 'B' && antes && antes !== 'segui';
     var ov = document.createElement('div');
@@ -197,6 +210,10 @@
     var elegida = null;
 
     (async function () {
+      /* El reparto espera a que el reverso este bajado. Si no, el mazo cae con
+         las cartas en blanco y recien despues aparece el dibujo. Como se pide
+         desde que carga la pagina, casi siempre ya esta listo y no se nota. */
+      await dorsoListo;
       // el mazo baja desde arriba
       cartas.forEach(function (c, i) { pos(c, cx, -ch - 60 - i * 10, rnd(-25, 25), 0.8, 0); c.style.zIndex = 3 - i; });
       await esperar(80);
@@ -247,6 +264,17 @@
       pos(otras[0], 4 - (cw - ancho) / 2, cy + ch * 0.12, -8, chico, 0.55);
       pos(otras[1], W - 4 - ancho - (cw - ancho) / 2, cy + ch * 0.12, 8, chico, 0.55);
       otras.forEach(function (o) { o.classList.add('pj-apagada'); o.style.zIndex = 1; });
+      /* 'Segui participando' ya no le toca a nadie (peso 0 en juego-cartas.json),
+         pero se sigue viendo: una de cada dos veces se da vuelta una de las
+         cartas que quedaron, para que se note que estaba ahi. */
+      if (Math.random() < 0.5) {
+        var muestra = otras[Math.floor(Math.random() * otras.length)];
+        var cara = muestra && muestra.querySelector('.pj-frente img');
+        if (cara) {
+          cara.src = img(PREMIOS.segui.img);
+          setTimeout(function () { muestra.classList.add('pj-girada'); }, 900);
+        }
+      }
       c.style.zIndex = 9;
       c.classList.add('pj-elegida');
       pos(c, cx, cy - ch * 0.06, 0, 1.12, 0.35);
