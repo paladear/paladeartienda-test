@@ -2246,7 +2246,7 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=17">
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=18">
 <link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=1">
 <script src="seasonal/christmas/juego-cartas.js?v=1" defer></script>
 <script>
@@ -11292,6 +11292,64 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
   /* 3 ── El carrito flotante queda fijo en su lugar: antes se escondia al bajar
      y se corria hacia arriba para no tapar los "Agregar", y al scrollear se movia
      demasiado. Lo pidio el dueño (30-11-2026). */
+})();
+</script>
+<script>
+/* Popup navideño del juego de cartas. Sólo en el inicio y una vez por visitante,
+   igual que el tutorial al que reemplaza este mes. */
+(function(){
+  if(!document.body.classList.contains('pal-christmas'))return;
+
+  /* Este mes no debe salir el tutorial «¿Cómo comprar?». Se le CAMBIA EL ID en
+     vez de ocultarlo por CSS: su código hace `if(!ov)return;` ANTES de marcar su
+     flag en localStorage, así que al no encontrarlo no consume la única
+     aparición que tiene por visitante y en enero vuelve a salir normal. */
+  var tut=document.getElementById('tutbOverlay');
+  if(tut)tut.id='tutbOverlay-pausa-navidad';
+
+  var CLAVE=(typeof window._LS==='function')?window._LS('pal_popup_navidad_v1'):'pal_popup_navidad_v1';
+  try{ if(localStorage.getItem(CLAVE))return; }catch(e){}
+  if(!document.body.classList.contains('hv-home'))return;
+
+  function mostrar(){
+    if(document.getElementById('pxpop'))return;
+    var ov=document.createElement('div');
+    ov.id='pxpop'; ov.className='pxpop';
+    ov.innerHTML=
+      '<div class="pxpop-caja">'+
+        '<img class="pxpop-img" src="seasonal/christmas/popup-navidad.webp?v=1" '+
+             'alt="Esta Navidad, probá tu suerte: con tu compra superior a $40.000 elegí una carta y participá por descuentos y regalos sorpresa.">'+
+        '<button type="button" class="pxpop-ir">Ver productos</button>'+
+      '</div>'+
+      '<button type="button" class="pxpop-x" aria-label="Cerrar">&times;</button>';
+    document.body.appendChild(ov);
+    try{localStorage.setItem(CLAVE,String(Date.now()));}catch(e){}
+
+    function cerrar(){
+      ov.classList.remove('pxpop-on');
+      document.removeEventListener('keydown',porTecla);
+      setTimeout(function(){ if(ov.parentNode)ov.parentNode.removeChild(ov); },300);
+    }
+    function irAProductos(){ cerrar(); try{ if(typeof switchTab==='function')switchTab('minorista'); }catch(e){} }
+    function porTecla(e){ if(e.key==='Escape')cerrar(); }
+
+    ov.querySelector('.pxpop-x').onclick=cerrar;
+    ov.querySelector('.pxpop-ir').onclick=irAProductos;
+    ov.querySelector('.pxpop-img').onclick=irAProductos;
+    ov.addEventListener('click',function(e){ if(e.target===ov)cerrar(); });
+    document.addEventListener('keydown',porTecla);
+
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ ov.classList.add('pxpop-on'); }); });
+  }
+
+  /* Se espera a que la imagen esté lista para que no aparezca el marco vacío. */
+  function arrancar(){
+    var pre=new Image();
+    pre.onload=pre.onerror=function(){ setTimeout(mostrar,250); };
+    pre.src='seasonal/christmas/popup-navidad.webp?v=1';
+  }
+  if(document.readyState==='complete')setTimeout(arrancar,500);
+  else window.addEventListener('load',function(){setTimeout(arrancar,500);});
 })();
 </script>
 </body>
