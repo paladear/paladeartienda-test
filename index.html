@@ -2246,7 +2246,7 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=18">
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=19">
 <link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=1">
 <script src="seasonal/christmas/juego-cartas.js?v=1" defer></script>
 <script>
@@ -11298,19 +11298,6 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
 /* Popup navideño del juego de cartas. Sólo en el inicio y una vez por visitante,
    igual que el tutorial al que reemplaza este mes. */
 (function(){
-  if(!document.body.classList.contains('pal-christmas'))return;
-
-  /* Este mes no debe salir el tutorial «¿Cómo comprar?». Se le CAMBIA EL ID en
-     vez de ocultarlo por CSS: su código hace `if(!ov)return;` ANTES de marcar su
-     flag en localStorage, así que al no encontrarlo no consume la única
-     aparición que tiene por visitante y en enero vuelve a salir normal. */
-  var tut=document.getElementById('tutbOverlay');
-  if(tut)tut.id='tutbOverlay-pausa-navidad';
-
-  var CLAVE=(typeof window._LS==='function')?window._LS('pal_popup_navidad_v1'):'pal_popup_navidad_v1';
-  try{ if(localStorage.getItem(CLAVE))return; }catch(e){}
-  if(!document.body.classList.contains('hv-home'))return;
-
   function mostrar(){
     if(document.getElementById('pxpop'))return;
     var ov=document.createElement('div');
@@ -11342,14 +11329,31 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ ov.classList.add('pxpop-on'); }); });
   }
 
-  /* Se espera a que la imagen esté lista para que no aparezca el marco vacío. */
   function arrancar(){
+    /* Todo se decide acá adentro, no al cargar el script. El apagador de la
+       temporada quita la clase recién en DOMContentLoaded: si esto corriera
+       antes, con la navidad apagada igual pausaría el tutorial. */
+    if(!document.body.classList.contains('pal-christmas'))return;
+
+    /* Este mes no debe salir el tutorial «¿Cómo comprar?». Se le CAMBIA EL ID en
+       vez de ocultarlo por CSS: su código hace `if(!ov)return;` ANTES de marcar
+       su flag en localStorage, así que al no encontrarlo no consume la única
+       aparición que tiene por visitante y en enero vuelve a salir normal.
+       Los 120ms llegan antes que los 500ms del tutorial. */
+    var tut=document.getElementById('tutbOverlay');
+    if(tut)tut.id='tutbOverlay-pausa-navidad';
+
+    var CLAVE=(typeof window._LS==='function')?window._LS('pal_popup_navidad_v1'):'pal_popup_navidad_v1';
+    try{ if(localStorage.getItem(CLAVE))return; }catch(e){}
+    if(!document.body.classList.contains('hv-home'))return;
+
+    /* Se espera a que la imagen esté lista para que no aparezca el marco vacío. */
     var pre=new Image();
     pre.onload=pre.onerror=function(){ setTimeout(mostrar,250); };
     pre.src='seasonal/christmas/popup-navidad.webp?v=1';
   }
-  if(document.readyState==='complete')setTimeout(arrancar,500);
-  else window.addEventListener('load',function(){setTimeout(arrancar,500);});
+  if(document.readyState==='complete')setTimeout(arrancar,120);
+  else window.addEventListener('load',function(){setTimeout(arrancar,120);});
 })();
 </script>
 </body>
