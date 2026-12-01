@@ -2246,7 +2246,7 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=23">
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=24">
 <link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=1">
 <script src="seasonal/christmas/juego-cartas.js?v=1" defer></script>
 <script>
@@ -8671,8 +8671,14 @@ var _PAGO_LBL = {
 };
 
 // Total del pedido, el mismo numero que muestra el resumen del checkout.
+/* Total a precio de lista 1. Es la base con la que la tienda decide el precio
+   por volumen (desde $80.000) y, por eso mismo, el nivel del juego de cartas.
+   NO es lo que se paga: al pasar a lista 2 el total baja. */
+function _coBaseVolumen(){
+  return cart.reduce(function(a,i){ return a+_itemMin(i); }, 0);
+}
 function _coTotalPedido(){
-  var totalMin = cart.reduce(function(a,i){ return a+_itemMin(i); }, 0);
+  var totalMin = _coBaseVolumen();
   var esMay = totalMin >= 80000;   // a partir de $80.000 rige el precio de lista 2
   return cart.reduce(function(a,i){ return a+(esMay ? _itemMay(i) : _itemMinConOferta(i)); }, 0);
 }
@@ -8682,7 +8688,12 @@ function _coTotalPedido(){
 // antes del descuento.
 // El nivel se mide con el total que el cliente ve en el checkout (lo que paga): si
 // saca productos y queda debajo del minimo, el premio deja de valer.
-function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coTotalPedido()) : null; }
+/* premio() necesita DOS totales: la base de volumen (lista 1, que define el
+   nivel) y lo que se paga de verdad (de donde sale el %). Antes recibia uno
+   solo, el YA rebajado: una compra de $85.000 que con lista 2 pasa a pagar
+   $72.000 caia por debajo del minimo, el juego la leia como nivel A y volvia a
+   aplicar el 15% que ya no corresponde arriba de $80.000. */
+function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coBaseVolumen(), _coTotalPedido()) : null; }
 window._coRefrescarNavidad = function(){ _coRenderSummary(); _coRenderEnvio(); };
 
 /* costo: 0 sin cargo | >0 lo que se cobra | null no se puede calcular todavia
@@ -8906,7 +8917,7 @@ function abrirCheckout(venta) {
   _coAutocompletar();
   _coBuildDirOpts();
   _coNombreCompacto();
-  if (window.palJuego) palJuego.alAbrirCheckout(_coVenta, _coTotalPedido());
+  if (window.palJuego) palJuego.alAbrirCheckout(_coVenta, _coBaseVolumen(), _coTotalPedido());
   if (!history.state || history.state.view !== 'checkout') {
     _palPushOverlay('checkout');
   }
