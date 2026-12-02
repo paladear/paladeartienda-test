@@ -155,11 +155,9 @@
     ov.innerHTML =
       '<div class="pj-fuegos" aria-hidden="true"></div>' +
       '<div class="pj-caja">' +
-        '<div class="pj-kicker">🎄 Navidad en Paladear</div>' +
-        '<h2 class="pj-tit">' + (nv === 'B' ? '¡Tu compra tiene regalo!' : '¡Tu compra tiene premio!') + '</h2>' +
-        '<p class="pj-sub">' + (nv === 'B'
-          ? 'Superaste los $' + fmt(CFG.minimoB) + '. Elegí una carta y descubrí tu regalo.'
-          : 'Superaste los $' + fmt(CFG.minimoA) + '. Elegí una carta y descubrí tu descuento para esta compra.') +
+        '<div class="pj-kicker">Fiestas en Paladear</div>' +
+        '<h2 class="pj-tit">Elegí tu carta</h2>' +
+        '<p class="pj-sub">Tocá una carta para elegirla.' +
           (perdes ? '<br><small>Los premios no se suman: vale el de esta jugada.</small>' : '') + '</p>' +
         '<div class="pj-mesa"></div>' +
         '<div class="pj-pie"><p class="pj-ayuda" aria-live="polite">Mezclando las cartas…</p>' +
@@ -196,7 +194,10 @@
 
     // medidas de la mesa
     var W = mesa.clientWidth || Math.min(560, window.innerWidth - 32);
-    var cw = Math.min(150, Math.floor((W - 24) / 3.25)), ch = Math.round(cw * 1.5), gap = Math.round(cw * 0.12);
+    /* 1.4 = la proporcion real de las cartas (750x1050). Con 1.5 el hueco era
+       mas angosto que la imagen y `object-fit:cover` recortaba los costados,
+       comiendose el margen claro del borde. */
+    var cw = Math.min(150, Math.floor((W - 24) / 3.25)), ch = Math.round(cw * 1.4), gap = Math.round(cw * 0.12);
     var Hm = Math.round(Math.max(ch * 1.25, Math.min(window.innerHeight * 0.5, ch * 1.95)));
     mesa.style.height = Hm + 'px';
     var cx = (W - cw) / 2, cy = (Hm - ch) / 2;
