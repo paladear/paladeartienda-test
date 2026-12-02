@@ -2246,9 +2246,9 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=27">
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=28">
 <link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=3">
-<script src="seasonal/christmas/juego-cartas.js?v=4" defer></script>
+<script src="seasonal/christmas/juego-cartas.js?v=5" defer></script>
 <script>
 /* Temporada navideña. Va ENCENDIDA en el HTML (clase en el body, CSS en el
    head, hero de diciembre en el <source>): asi se pinta navideña desde el
@@ -11317,7 +11317,8 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
       '<div class="pxpop-caja">'+
         '<img class="pxpop-img" src="seasonal/christmas/popup-navidad.webp?v=2" '+
              'alt="Esta Navidad, probá tu suerte: con tu compra superior a $40.000 elegí una carta y participá por descuentos y regalos sorpresa.">'+
-        '<button type="button" class="pxpop-ir">Ver productos</button>'+
+        /* el boton "Ver productos" ya viene dibujado en la imagen: tocar la
+           pieza lleva a productos, no hace falta otro boton debajo */
       '</div>'+
       '<button type="button" class="pxpop-x" aria-label="Cerrar">&times;</button>';
     document.body.appendChild(ov);
@@ -11332,7 +11333,7 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
     function porTecla(e){ if(e.key==='Escape')cerrar(); }
 
     ov.querySelector('.pxpop-x').onclick=cerrar;
-    ov.querySelector('.pxpop-ir').onclick=irAProductos;
+
     ov.querySelector('.pxpop-img').onclick=irAProductos;
     ov.addEventListener('click',function(e){ if(e.target===ov)cerrar(); });
     document.addEventListener('keydown',porTecla);
