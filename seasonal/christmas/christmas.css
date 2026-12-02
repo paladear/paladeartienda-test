@@ -134,8 +134,11 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
 .pxpop-caja{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;
   transform:scale(.94) translateY(8px);transition:transform .34s cubic-bezier(.22,1,.36,1)}
 .pxpop.pxpop-on .pxpop-caja{transform:none}
+/* La pieza va con un margen claro alrededor y las esquinas redondeadas, como
+   una carta: recortada justo sobre el borde azul quedaba dura y sin respiro. */
 .pxpop-img{display:block;width:auto;height:auto;max-width:min(88vw,400px);max-height:70vh;
-  cursor:pointer;animation:pxpopGlow 3.6s ease-in-out infinite}
+  cursor:pointer;background:#f2ede1;padding:9px;border-radius:20px;
+  box-sizing:border-box;animation:pxpopGlow 3.6s ease-in-out infinite}
 @keyframes pxpopGlow{
   0%,100%{filter:drop-shadow(0 0 14px rgba(242,196,106,.30)) drop-shadow(0 20px 42px rgba(0,0,0,.55))}
   50%    {filter:drop-shadow(0 0 28px rgba(248,210,132,.58)) drop-shadow(0 20px 42px rgba(0,0,0,.55))}
