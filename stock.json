@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-02T14:11:23",
+ "actualizado": "2026-12-02T14:32:22",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
@@ -94,7 +94,7 @@
    "precio_minorista": 4630.0,
    "precio_mayorista": 4070.0,
    "disponible": "si",
-   "cantidad": 16.0
+   "cantidad": 15.0
   },
   {
    "articulo": "1894",
@@ -355,7 +355,7 @@
    "precio_minorista": 10000.0,
    "precio_mayorista": 7940.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "1066",
@@ -2341,8 +2341,8 @@
    "articulo": "2315",
    "nombre": "HARINA DE ALMENDRAS C/PIEL",
    "rubro": "HARINAS",
-   "precio_minorista": 26020.0,
-   "precio_mayorista": 22200.0,
+   "precio_minorista": 38290.0,
+   "precio_mayorista": 32670.0,
    "disponible": "si",
    "cantidad": 9.16
   },
@@ -3025,8 +3025,8 @@
    "articulo": "2096",
    "nombre": "MAPLE \"SYRUP\" JARABE DE ARCE X250ML",
    "rubro": "AZUCAR, CACAO Y REPOSTERIA",
-   "precio_minorista": 22270.0,
-   "precio_mayorista": 19650.0,
+   "precio_minorista": 24990.0,
+   "precio_mayorista": 22050.0,
    "disponible": "si",
    "cantidad": 4.0
   },
@@ -3190,7 +3190,7 @@
    "precio_minorista": 800.0,
    "precio_mayorista": 660.0,
    "disponible": "si",
-   "cantidad": 69.0
+   "cantidad": 68.0
   },
   {
    "articulo": "2040",
