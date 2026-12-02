@@ -54,9 +54,9 @@
   var dorsoListo = new Promise(function (ok) {
     var i = new Image();
     i.onload = i.onerror = function () { ok(); };
-    i.src = CARPETA + 'cartas/reverso.webp?v=3';
+    i.src = CARPETA + 'cartas/reverso.webp?v=4';
   });
-  var img = function (n) { return CARPETA + 'cartas/' + n + '.webp?v=' + (n === 'reverso' ? '3' : '2'); };
+  var img = function (n) { return CARPETA + 'cartas/' + n + '.webp?v=4'; };
   var fmt = function (n) { return Math.round(n).toLocaleString('es-AR'); };
   var lento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var esperar = function (ms) { return new Promise(function (r) { setTimeout(r, lento ? Math.min(ms, 120) : ms); }); };
@@ -133,6 +133,9 @@
   function jugar(nv, total) {
     if (abierto) return;
     abierto = true;
+    /* Hay dos cartas de "segui participando": una habla de descuentos (nivel A)
+       y la otra de regalos (nivel B). Se elige la que corresponde al nivel. */
+    PREMIOS.segui.img = (nv === 'B') ? 'segui-regalos' : 'segui-participando';
     var pool = Object.keys(pesos(nv)).filter(function (k) { return pesos(nv)[k] > 0; });
     /* Los premios se bajan en segundo plano; el reverso ya viene pedido desde
        que cargo la pagina. 'segui' se suma aparte porque ya no se sortea pero
@@ -146,6 +149,7 @@
     ov.setAttribute('aria-modal', 'true');
     ov.setAttribute('aria-label', 'Juego navideño');
     ov.innerHTML =
+      '<div class="pj-fuegos" aria-hidden="true"></div>' +
       '<canvas class="pj-nieve" aria-hidden="true"></canvas>' +
       '<div class="pj-caja">' +
         '<div class="pj-kicker">🎄 Navidad en Paladear</div>' +
@@ -162,6 +166,14 @@
     document.body.appendChild(ov);
     requestAnimationFrame(function () { ov.classList.add('pj-on'); });
 
+    /* Los fuegos van inline (no como <img> ni background) para poder animar
+       cada explosion por separado: el svg trae 8 grupos .burst y el css los
+       hace estallar desfasados. */
+    (function () {
+      var caja = ov.querySelector('.pj-fuegos');
+      fetch(CARPETA + 'fuegos.svg').then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (t) { if (t && caja) caja.innerHTML = t; }).catch(function () {});
+    })();
     var nieve = copos(ov.querySelector('.pj-nieve'));
     var mesa = ov.querySelector('.pj-mesa');
     var ayuda = ov.querySelector('.pj-ayuda');
