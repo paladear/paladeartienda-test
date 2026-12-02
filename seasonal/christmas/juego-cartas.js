@@ -39,8 +39,12 @@
     caja: { img: 'caja-dulce', titulo: '¡Ganaste una caja dulce!', corto: 'Caja dulce de regalo',
             sub: 'Nueces confitadas y maní con chocolate, de regalo junto con tu pedido.',
             msg: 'Caja dulce (nueces confitadas y maní con chocolate)' },
-    vale: { img: 'vale-10000', titulo: '¡Ganaste un vale de $10.000!', corto: 'Vale de $10.000',
-            sub: 'Un vale de compra de mercadería por $10.000.', msg: 'Vale de compra de mercadería por $10.000' },
+    /* La Gift Card NO se descuenta de esta compra: vale para el proximo pedido.
+       Tecnicamente ya era asi (sin `pct`, el descuento es 0), pero el texto no
+       lo decia y se podia entender al reves. */
+    vale: { img: 'vale-10000', titulo: '¡Ganaste una Gift Card de $10.000!', corto: 'Gift Card de $10.000',
+            sub: 'Es para tu próximo pedido: no se descuenta de esta compra.',
+            msg: 'Gift Card de $10.000 para su próximo pedido' },
     segui: { img: 'segui-participando', titulo: '¡Seguí participando!',
              sub: 'Esta vez no tocó premio. En tu próxima compra volvés a jugar.' }
   };
