@@ -62,3 +62,29 @@
   .pj-lista .pj-flota{animation:none}
   .pj-in{transition-duration:.2s}
 }
+
+/* ── FUEGOS ARTIFICIALES DEL FONDO ───────────────────────────────────
+   El svg de Juani trae 8 grupos .burst. Se insertan inline (no como imagen)
+   justamente para poder animarlos: cada uno estalla —arranca chico, se abre
+   de golpe y se apaga— con su propio retraso, asi nunca explotan todos a la
+   vez. Es el mismo estilo de rayos dorados que tienen las cartas. */
+.pj-fuegos{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.pj-fuegos svg{width:100%;height:100%;display:block}
+.pj-fuegos .burst{transform-box:fill-box;transform-origin:50% 50%;
+  animation:pjEstalla 5.4s ease-out infinite;will-change:transform,opacity}
+.pj-fuegos .b0{animation-delay:-.2s}  .pj-fuegos .b1{animation-delay:-1.1s}
+.pj-fuegos .b2{animation-delay:-2.3s} .pj-fuegos .b3{animation-delay:-3.1s}
+.pj-fuegos .b4{animation-delay:-.7s}  .pj-fuegos .b5{animation-delay:-1.8s}
+.pj-fuegos .b6{animation-delay:-2.8s} .pj-fuegos .b7{animation-delay:-4.1s}
+@keyframes pjEstalla{
+  0%   {opacity:0;   transform:scale(.18)}
+  9%   {opacity:1;   transform:scale(1.04)}
+  20%  {opacity:.92; transform:scale(1)}
+  58%  {opacity:.5;  transform:scale(1.06)}
+  100% {opacity:0;   transform:scale(1.16)}
+}
+/* la nieve queda, pero mas tenue: los fuegos son los protagonistas */
+.pj-nieve{opacity:.45}
+@media(prefers-reduced-motion:reduce){
+  .pj-fuegos .burst{animation:none;opacity:.8}
+}
