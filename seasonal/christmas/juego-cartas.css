@@ -33,10 +33,14 @@
   filter:drop-shadow(0 0 14px rgba(243,212,138,.9));animation-play-state:paused}
 @keyframes pj-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 
-.pj-elegida .pj-flota{filter:drop-shadow(0 0 24px rgba(243,212,138,.7))}
+/* El halo dorado tambien venia muy fuerte para una carta clara. */
+.pj-elegida .pj-flota{filter:drop-shadow(0 0 18px rgba(243,212,138,.42))}
 .pj-apagada{opacity:.5}
+/* El barrido estaba pensado para las cartas viejas, azul oscuro. Las nuevas son
+   crema clara: con el blanco casi opaco las letras no se leian. Va mucho mas
+   suave, apenas un reflejo. */
 .pj-brillo{position:absolute;inset:0;pointer-events:none;transform:translateX(-130%);
-  background:linear-gradient(115deg,transparent 28%,rgba(255,244,210,.9) 47%,rgba(255,255,255,.95) 50%,transparent 68%)}
+  background:linear-gradient(115deg,transparent 30%,rgba(255,246,222,.30) 47%,rgba(255,255,255,.38) 50%,transparent 66%)}
 .pj-brilla .pj-brillo{animation:pj-barrido 1.15s ease-out .05s}
 @keyframes pj-barrido{to{transform:translateX(130%)}}
 
