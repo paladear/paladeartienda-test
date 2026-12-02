@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-02T12:53:24",
+ "actualizado": "2026-12-02T13:05:29",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
- "sin_stock": 58,
+ "sin_stock": 57,
  "items": [
   {
    "articulo": "2265",
@@ -526,7 +526,7 @@
    "precio_minorista": 39600.0,
    "precio_mayorista": 34800.0,
    "disponible": "si",
-   "cantidad": 15.71
+   "cantidad": 15.61
   },
   {
    "articulo": "2001",
@@ -571,7 +571,7 @@
    "precio_minorista": 11790.0,
    "precio_mayorista": 9280.0,
    "disponible": "si",
-   "cantidad": 5.525
+   "cantidad": 5.3
   },
   {
    "articulo": "1118",
@@ -1831,7 +1831,7 @@
    "precio_minorista": 12510.0,
    "precio_mayorista": 10670.0,
    "disponible": "si",
-   "cantidad": 6.0
+   "cantidad": 5.0
   },
   {
    "articulo": "2145",
@@ -2638,10 +2638,10 @@
    "articulo": "2233",
    "nombre": "KEFIR DE AGUA \"KE.LIVE\" SABORIZADO X 950 ML",
    "rubro": "BEBIDAS",
-   "precio_minorista": 5100.0,
-   "precio_mayorista": 4350.0,
-   "disponible": "no",
-   "cantidad": 0.0
+   "precio_minorista": 5440.0,
+   "precio_mayorista": 4640.0,
+   "disponible": "si",
+   "cantidad": 15.0
   },
   {
    "articulo": "5086",
@@ -3541,7 +3541,7 @@
    "precio_minorista": 12140.0,
    "precio_mayorista": 9750.0,
    "disponible": "si",
-   "cantidad": 16.09
+   "cantidad": 15.845
   },
   {
    "articulo": "5096",
@@ -3676,7 +3676,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 15.54
+   "cantidad": 15.44
   },
   {
    "articulo": "1445",
@@ -5170,7 +5170,7 @@
    "precio_minorista": 6030.0,
    "precio_mayorista": 4870.0,
    "disponible": "si",
-   "cantidad": 5.805
+   "cantidad": 5.605
   },
   {
    "articulo": "1636",
@@ -5494,7 +5494,7 @@
    "precio_minorista": 6870.0,
    "precio_mayorista": 5540.0,
    "disponible": "si",
-   "cantidad": 12.0
+   "cantidad": 11.0
   },
   {
    "articulo": "5036",
