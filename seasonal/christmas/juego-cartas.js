@@ -150,7 +150,6 @@
     ov.setAttribute('aria-label', 'Juego navideño');
     ov.innerHTML =
       '<div class="pj-fuegos" aria-hidden="true"></div>' +
-      '<canvas class="pj-nieve" aria-hidden="true"></canvas>' +
       '<div class="pj-caja">' +
         '<div class="pj-kicker">🎄 Navidad en Paladear</div>' +
         '<h2 class="pj-tit">' + (nv === 'B' ? '¡Tu compra tiene regalo!' : '¡Tu compra tiene premio!') + '</h2>' +
@@ -174,7 +173,9 @@
       fetch(CARPETA + 'fuegos.svg').then(function (r) { return r.ok ? r.text() : ''; })
         .then(function (t) { if (t && caja) caja.innerHTML = t; }).catch(function () {});
     })();
-    var nieve = copos(ov.querySelector('.pj-nieve'));
+    /* Sin nieve: el fondo son los fuegos. Se deja el objeto para no tocar el
+       cierre, que llama a nieve.parar(). */
+    var nieve = { parar: function () {} };
     var mesa = ov.querySelector('.pj-mesa');
     var ayuda = ov.querySelector('.pj-ayuda');
     var pie = ov.querySelector('.pj-pie');
