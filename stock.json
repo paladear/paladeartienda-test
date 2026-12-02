@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-02T14:08:23",
+ "actualizado": "2026-12-02T14:11:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 614,
- "sin_stock": 57,
+ "sin_stock": 55,
  "items": [
   {
    "articulo": "2265",
@@ -2343,8 +2343,8 @@
    "rubro": "HARINAS",
    "precio_minorista": 26020.0,
    "precio_mayorista": 22200.0,
-   "disponible": "no",
-   "cantidad": -0.84
+   "disponible": "si",
+   "cantidad": 9.16
   },
   {
    "articulo": "1293",
@@ -3027,8 +3027,8 @@
    "rubro": "AZUCAR, CACAO Y REPOSTERIA",
    "precio_minorista": 22270.0,
    "precio_mayorista": 19650.0,
-   "disponible": "no",
-   "cantidad": 0.0
+   "disponible": "si",
+   "cantidad": 4.0
   },
   {
    "articulo": "2186",
