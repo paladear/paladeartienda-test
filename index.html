@@ -8693,7 +8693,14 @@ function _coTotalPedido(){
    solo, el YA rebajado: una compra de $85.000 que con lista 2 pasa a pagar
    $72.000 caia por debajo del minimo, el juego la leia como nivel A y volvia a
    aplicar el 15% que ya no corresponde arriba de $80.000. */
-function _coNavidad(){ return (window.palJuego && _coVenta === 'minorista') ? palJuego.premio(_coBaseVolumen(), _coTotalPedido()) : null; }
+function _coNavidad(){
+  if (!window.palJuego || _coVenta !== 'minorista') return null;
+  var premio = palJuego.premio(_coBaseVolumen(), _coTotalPedido());
+  /* El 5% en efectivo no se acumula con el premio porcentual navideño. El
+     efectivo se coordina aparte; acá evitamos mostrar/aplicar ambos juntos. */
+  if (premio && premio.desc && _coPagoActual() === 'efectivo') return null;
+  return premio;
+}
 window._coRefrescarNavidad = function(){ _coRenderSummary(); _coRenderEnvio(); };
 
 /* costo: 0 sin cargo | >0 lo que se cobra | null no se puede calcular todavia
