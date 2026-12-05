@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-05T18:02:23",
+ "actualizado": "2026-12-05T18:23:22",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
@@ -526,7 +526,7 @@
    "precio_minorista": 39600.0,
    "precio_mayorista": 34800.0,
    "disponible": "si",
-   "cantidad": 11.89
+   "cantidad": 11.79
   },
   {
    "articulo": "2001",
@@ -1237,7 +1237,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 5.872
+   "cantidad": 5.822
   },
   {
    "articulo": "5041",
@@ -3397,7 +3397,7 @@
    "precio_minorista": 3500.0,
    "precio_mayorista": 2810.0,
    "disponible": "si",
-   "cantidad": 7.0
+   "cantidad": 6.0
   },
   {
    "articulo": "1410",
@@ -3547,8 +3547,8 @@
    "articulo": "5096",
    "nombre": "MOLDES",
    "rubro": "AZUCAR, CACAO Y REPOSTERIA",
-   "precio_minorista": 500.0,
-   "precio_mayorista": 400.0,
+   "precio_minorista": 300.0,
+   "precio_mayorista": 200.0,
    "disponible": "si",
    "cantidad": 8.0
   },
@@ -3685,7 +3685,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 13.26
+   "cantidad": 13.06
   },
   {
    "articulo": "1445",
