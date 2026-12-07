@@ -1062,7 +1062,10 @@ body.mayorista-activo .prices>div:first-child .price-min{color:var(--muted-fg);o
 
 
 html,body{touch-action:manipulation}
-button,.opt-btn,.qty-btn,.add-btn,.cats-dd-btn,.card-edit-btn,.card-del-btn,.catalog-filter-btn,.bnav button,#cart-fab{touch-action:manipulation}
+button,.opt-btn,.qty-btn,.add-btn,.cats-dd-btn,.card-edit-btn,.card-del-btn,.catalog-filter-btn,.bnav button,#cart-fab,
+.pcard,.qty-row,.mini-qty-btn,.mix-add-btn,.granola-add-btn,.blend-add-btn,.product-detail-buy,.cart-item-controls{
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent
+}
 
 @media(max-width:767px){#mainContainer{padding:12px 12px}}
 @media(max-width:767px){
@@ -2246,40 +2249,16 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
   body.fab-escondido #cart-fab,body.fab-escondido #backToTop{transform:none}
 }
 </style>
-<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=29">
-<link rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=3">
-<script src="seasonal/christmas/juego-cartas.js?v=5" defer></script>
-<script>
-/* Temporada navideña. Va ENCENDIDA en el HTML (clase en el body, CSS en el
-   head, hero de diciembre en el <source>): asi se pinta navideña desde el
-   primer frame. Antes se encendia por JS despues de este fetch y se veia la
-   pagina sin navidad unos 400ms en cada carga.
-   Este bloque solo la APAGA si el panel dice que no corresponde. */
-(function(){
-  var esTester=location.hostname==='localhost'||location.hostname==='127.0.0.1'||/-test(\/|$)/.test(location.pathname);
-  var forzado=esTester?new URLSearchParams(location.search).get('navidad'):null;
-  function apagar(){
-    document.documentElement.classList.add('pal-sin-navidad');
-    var q=function(){
-      var b=document.body;if(b)b.classList.remove('pal-christmas');
-      document.querySelectorAll('.min-home-hero picture [data-pal-original]').forEach(function(el){
-        var o=el.getAttribute('data-pal-original');
-        if(el.tagName==='SOURCE')el.setAttribute('srcset',o); else el.setAttribute('src',o);
-      });
-      var l=document.getElementById('palXmasCss');if(l)l.remove();
-    };
-    if(document.body)q();else document.addEventListener('DOMContentLoaded',q,{once:true});
-  }
-  if(forzado==='0'){apagar();return;}
-  if(forzado==='1')return;
-  fetch('catalogo-panel.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(j){
-    var n=j&&j.config&&j.config.temporadas&&j.config.temporadas.navidad||{};
-    var ahora=Date.now(),desde=n.desde?Date.parse(n.desde):0,hasta=n.hasta?Date.parse(n.hasta):0;
-    var activo=!!n.activo&&(!desde||ahora>=desde)&&(!hasta||ahora<hasta);
-    if(!activo)apagar();
-  }).catch(function(){});
-})();
-</script>
+<link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=31">
+<link id="palXmasJuegoCss" rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=4">
+<script src="seasonal/christmas/juego-cartas.js?v=9" defer></script>
+<!-- Temporada navideña: va escrita DIRECTO en el HTML —el CSS de arriba, la
+     clase pal-christmas del body y las fotos de diciembre en el <picture>—, asi
+     la pagina se pinta navideña desde el primer frame.
+     Antes arrancaba apagada y la encendia un script despues de bajar
+     catalogo-panel.json (478 KB, ~0,4 s): se veia el home normal, despues el
+     hero viejo y recien al final el navideño. Esas eran las "capas".
+     Para sacar la Navidad se editan esos tres lugares, como en la mayorista. -->
 </head>
 <body class="hv-home min-redesign pal-christmas">
 
@@ -3245,7 +3224,7 @@ body.min-redesign.hv-home .min-home-hero>picture img{object-fit:cover;object-pos
   <section class="min-home-hero" aria-label="Descubrí el placer de Paladear">
     <picture>
       <source media="(max-width:767px)" srcset="seasonal/christmas/hero-navidad.webp?v=3" data-pal-original="home-hero-minorista-mobile-v12.webp">
-      <img src="seasonal/christmas/hero-nav-desktop.webp?v=2" data-pal-original="home-hero-minorista-desktop-v6.webp" alt="Mesa navideña con productos Paladear: bolsa, frutos secos y bolitas de Navidad" fetchpriority="high" decoding="async">
+      <img src="seasonal/christmas/hero-nav-desktop.webp?v=2" data-pal-original="home-hero-minorista-desktop-v6.webp" alt="Mesa navideña con productos de Paladear" fetchpriority="high" decoding="async">
     </picture>
     <div class="min-home-hero-copy">
       <h1><span class="hero-may">Descubrí el</span><span class="hero-may">placer de</span><span class="min-brand-line"><i class="min-brand-word" aria-hidden="true"></i><b class="min-brand-punto" aria-hidden="true">.</b><i class="min-visually-hidden">Paladear.</i></span></h1>
@@ -8697,7 +8676,9 @@ function _coNavidad(){
   if (!window.palJuego || _coVenta !== 'minorista') return null;
   var premio = palJuego.premio(_coBaseVolumen(), _coTotalPedido());
   /* El 5% en efectivo no se acumula con el premio porcentual navideño. El
-     efectivo se coordina aparte; acá evitamos mostrar/aplicar ambos juntos. */
+     efectivo se coordina aparte; acá evitamos mostrar/aplicar ambos juntos.
+     Solo afecta a los descuentos (d5/d10/d15): los regalos fisicos —vino,
+     confituras, gift card— tienen desc=0 y se conservan igual. */
   if (premio && premio.desc && _coPagoActual() === 'efectivo') return null;
   return premio;
 }
@@ -8791,7 +8772,10 @@ window._coRenderEnvio = _coRenderEnvio;
   document.addEventListener('change', function(ev){
     if (!ev.target) return;
     if (ev.target.name === 'coDirSel') { _coActualizarCargo(); _coRenderEnvio(); }
-    if (ev.target.name === 'coPago') _coRenderEnvio();
+    /* Al cambiar el metodo de pago hay que redibujar TAMBIEN el resumen: con
+       efectivo el premio porcentual deja de aplicarse, y si solo se refresca el
+       envio el total en pantalla queda distinto del que se manda por WhatsApp. */
+    if (ev.target.name === 'coPago') _coRefrescarNavidad();
   });
 })();
 
@@ -10199,7 +10183,11 @@ window.copiarLinkParaNavegador = function() {
   .descb-copy strong{letter-spacing:-.01em}
 }
 @media(min-width:768px){
-  .min-redesign .descb-banner{height:clamp(270px,21.5vw,330px)!important;min-height:270px!important}
+  /* El texto de adentro ocupa 98px y la caja media 270: quedaban 86px de crema
+     vacia arriba y otros 86 abajo. Se baja el alto para que la franja acompañe
+     al contenido; la ilustracion de los costados va con object-fit:cover y
+     sigue entrando. */
+  .min-redesign .descb-banner{height:clamp(190px,15vw,240px)!important;min-height:190px!important}
   .min-redesign .descb-art{object-fit:cover!important;object-position:center!important}
   .min-redesign .descb-banner::before{
     left:50%!important;top:50%!important;width:min(760px,57vw)!important;height:74%!important;aspect-ratio:auto!important;
@@ -11341,7 +11329,14 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
 
     ov.querySelector('.pxpop-x').onclick=cerrar;
 
-    ov.querySelector('.pxpop-img').onclick=irAProductos;
+    ov.querySelector('.pxpop-img').onclick=function(e){
+      /* La pieza trae una X dibujada arriba a la derecha. Como el click lo toma
+         la imagen entera, tocar esa X llevaba a productos en vez de cerrar.
+         Si el toque cae en esa esquina, cierra y deja al cliente en el home. */
+      var r=this.getBoundingClientRect();
+      if((e.clientX-r.left)/r.width > 0.84 && (e.clientY-r.top)/r.height < 0.17){ cerrar(); return; }
+      irAProductos();
+    };
     ov.addEventListener('click',function(e){ if(e.target===ov)cerrar(); });
     document.addEventListener('keydown',porTecla);
 
