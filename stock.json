@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-07T10:26:22",
+ "actualizado": "2026-12-07T10:41:24",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
- "sin_stock": 56,
+ "sin_stock": 57,
  "items": [
   {
    "articulo": "2265",
@@ -732,8 +732,8 @@
    "rubro": "FRUTOS SECOS",
    "precio_minorista": 56150.0,
    "precio_mayorista": 44200.0,
-   "disponible": "si",
-   "cantidad": 0.84
+   "disponible": "no",
+   "cantidad": -0.145
   },
   {
    "articulo": "1135",
@@ -1237,7 +1237,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 5.422
+   "cantidad": 4.422
   },
   {
    "articulo": "5041",
@@ -3541,7 +3541,7 @@
    "precio_minorista": 12140.0,
    "precio_mayorista": 9750.0,
    "disponible": "si",
-   "cantidad": 13.805
+   "cantidad": 13.505
   },
   {
    "articulo": "5096",
