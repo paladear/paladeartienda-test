@@ -5,7 +5,17 @@
   "hasta": "2026-12-31",
   "minimoA": 40000,
   "minimoB": 80000,
-  "probA": { "d5": 40, "d10": 25, "d15": 10, "segui": 0 },
-  "probB": { "vino": 35, "caja": 20, "vale": 10, "segui": 0 },
+  "probA": {
+    "d5": 40,
+    "d10": 25,
+    "d15": 10,
+    "segui": 0
+  },
+  "probB": {
+    "vino": 35,
+    "caja": 20,
+    "vale": 10,
+    "segui": 0
+  },
   "vinosRestantes": 18
 }
