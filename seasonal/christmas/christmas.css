@@ -108,7 +108,12 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
      se metia debajo del menu y se cortaba. Va a 19,6% —queda 10px de aire bajo
      el menu— y el titulo baja un escalon para que el bloque entero entre entre
      los dos limites sin apretarse. */
-  body.pal-christmas.min-redesign.hv-home .min-home-hero-copy{top:19.6%!important}
+  /* OJO: 19,6% era el alto del hero A 1440 DE ANCHO. Como el hero se achica con
+     la ventana pero el menu mide siempre lo mismo en px, abajo de 1440 el
+     titulo se metia debajo del menu: a 938 de ancho se solapaban 19px y la
+     primera linea se veia cortada. Con max() el texto no sube nunca de 162px,
+     que es el menu (150px) mas aire. */
+  body.pal-christmas.min-redesign.hv-home .min-home-hero-copy{top:max(19.6%,162px)!important}
   body.pal-christmas.min-redesign.hv-home .min-home-hero-copy h1{font-size:clamp(44px,4vw,62px)!important}
   .pal-christmas .header .logo-wrap{z-index:10;overflow:visible!important}
   /* En escritorio el logo esta a 12px del borde y el gorro sobresale 24px:
@@ -116,6 +121,18 @@ body.pal-christmas .bnav{grid-template-columns:repeat(4,minmax(0,1fr))!important
      entra entero. Lleva body + .min-redesign porque
      `body.min-redesign.hv-home .header .logo-wrap` le ganaba en especificidad. */
   body.pal-christmas.min-redesign .header .logo-wrap{top:26px!important}
+}
+/* Empujado el texto abajo del menu, el hero 16:9 queda muy bajo en ventanas
+   chicas (528px de alto a 938 de ancho) y el boton "Ver productos" caia sobre
+   la crema. Debajo de 1024 el hero se hace mas alto para que entre entero. */
+@media(min-width:768px) and (max-width:1023px){
+  body.pal-christmas.min-redesign.hv-home .min-home-hero{aspect-ratio:16/11!important;height:auto!important}
+}
+/* Y el titulo baja de tamaño mientras el hero sigue siendo angosto: a 44px las
+   tres lineas no entraban entre el menu y la onda crema. */
+@media(min-width:768px) and (max-width:1199px){
+  body.pal-christmas.min-redesign.hv-home .min-home-hero-copy h1{font-size:clamp(28px,3.5vw,40px)!important}
+  body.pal-christmas.min-redesign.hv-home .min-home-hero-copy p{font-size:14px!important;margin-top:8px!important}
 }
 @media(min-width:1024px){
   .pal-christmas.hv-home .header{height:112px;min-height:112px}
