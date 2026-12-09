@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-09T12:23:21",
+ "actualizado": "2026-12-09T12:41:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
- "sin_stock": 56,
+ "sin_stock": 58,
  "items": [
   {
    "articulo": "2265",
@@ -1237,7 +1237,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 13.872
+   "cantidad": 13.792
   },
   {
    "articulo": "5041",
@@ -1831,7 +1831,7 @@
    "precio_minorista": 12510.0,
    "precio_mayorista": 10670.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "2145",
@@ -1866,8 +1866,8 @@
    "rubro": "PRODUCTOS SIN TACC",
    "precio_minorista": 6440.0,
    "precio_mayorista": 5500.0,
-   "disponible": "si",
-   "cantidad": 1.0
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "2485",
@@ -3217,7 +3217,7 @@
    "precio_minorista": 9680.0,
    "precio_mayorista": 8510.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 1.0
   },
   {
    "articulo": "5065",
@@ -3685,7 +3685,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 11.99
+   "cantidad": 11.17
   },
   {
    "articulo": "1445",
@@ -3838,7 +3838,7 @@
    "precio_minorista": 4950.0,
    "precio_mayorista": 4010.0,
    "disponible": "si",
-   "cantidad": 8.97
+   "cantidad": 8.67
   },
   {
    "articulo": "1461",
@@ -5061,8 +5061,8 @@
    "rubro": "TOMATE TRITURADO",
    "precio_minorista": 5170.0,
    "precio_mayorista": 4170.0,
-   "disponible": "si",
-   "cantidad": 6.0
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "4464",
