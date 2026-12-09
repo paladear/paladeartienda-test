@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-09T19:35:24",
+ "actualizado": "2026-12-09T19:56:22",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
@@ -508,7 +508,7 @@
    "precio_minorista": 6000.0,
    "precio_mayorista": 5700.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2027",
@@ -670,7 +670,7 @@
    "precio_minorista": 26460.0,
    "precio_mayorista": 22570.0,
    "disponible": "si",
-   "cantidad": 12.585
+   "cantidad": 11.885
   },
   {
    "articulo": "5089",
@@ -985,7 +985,7 @@
    "precio_minorista": 4910.0,
    "precio_mayorista": 3850.0,
    "disponible": "si",
-   "cantidad": 2.595
+   "cantidad": 2.195
   },
   {
    "articulo": "2463",
@@ -1036,8 +1036,8 @@
    "articulo": "2328",
    "nombre": "BOMBITA DEFUMACION X 4 uni. - SAGRADA MADRE",
    "rubro": "PALADEAR HOME",
-   "precio_minorista": 1200.0,
-   "precio_mayorista": 1150.0,
+   "precio_minorista": 1270.0,
+   "precio_mayorista": 1190.0,
    "disponible": "si",
    "cantidad": 3.0
   },
@@ -1066,7 +1066,7 @@
    "precio_minorista": 21020.0,
    "precio_mayorista": 19040.0,
    "disponible": "si",
-   "cantidad": 7.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2382",
@@ -1075,7 +1075,7 @@
    "precio_minorista": 22170.0,
    "precio_mayorista": 20090.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2383",
@@ -1237,7 +1237,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 13.542
+   "cantidad": 13.292
   },
   {
    "articulo": "5041",
@@ -1336,7 +1336,7 @@
    "precio_minorista": 17840.0,
    "precio_mayorista": 14330.0,
    "disponible": "si",
-   "cantidad": 7.35
+   "cantidad": 7.1
   },
   {
    "articulo": "5013",
@@ -1408,7 +1408,7 @@
    "precio_minorista": 14530.0,
    "precio_mayorista": 11680.0,
    "disponible": "si",
-   "cantidad": 16.985
+   "cantidad": 16.785
   },
   {
    "articulo": "2076",
@@ -2326,7 +2326,7 @@
    "precio_minorista": 8160.0,
    "precio_mayorista": 6530.0,
    "disponible": "si",
-   "cantidad": 4.25
+   "cantidad": 3.25
   },
   {
    "articulo": "1291",
@@ -3487,7 +3487,7 @@
    "precio_minorista": 24140.0,
    "precio_mayorista": 19340.0,
    "disponible": "si",
-   "cantidad": 21.345
+   "cantidad": 21.045
   },
   {
    "articulo": "1426",
@@ -3523,7 +3523,7 @@
    "precio_minorista": 12400.0,
    "precio_mayorista": 9990.0,
    "disponible": "si",
-   "cantidad": 7.13
+   "cantidad": 6.73
   },
   {
    "articulo": "1429",
@@ -3532,7 +3532,7 @@
    "precio_minorista": 7790.0,
    "precio_mayorista": 6250.0,
    "disponible": "si",
-   "cantidad": 18.552
+   "cantidad": 18.352
   },
   {
    "articulo": "1430",
@@ -3712,7 +3712,7 @@
    "precio_minorista": 21670.0,
    "precio_mayorista": 17730.0,
    "disponible": "si",
-   "cantidad": 8.199
+   "cantidad": 7.699
   },
   {
    "articulo": "1450",
@@ -3838,7 +3838,7 @@
    "precio_minorista": 4950.0,
    "precio_mayorista": 4010.0,
    "disponible": "si",
-   "cantidad": 6.045
+   "cantidad": 5.675
   },
   {
    "articulo": "1461",
@@ -4090,7 +4090,7 @@
    "precio_minorista": 39060.0,
    "precio_mayorista": 31250.0,
    "disponible": "si",
-   "cantidad": 1.98
+   "cantidad": 1.88
   },
   {
    "articulo": "1517",
@@ -4846,7 +4846,7 @@
    "precio_minorista": 28610.0,
    "precio_mayorista": 22960.0,
    "disponible": "si",
-   "cantidad": 4.065
+   "cantidad": 3.965
   },
   {
    "articulo": "2433",
@@ -4990,7 +4990,7 @@
    "precio_minorista": 15000.0,
    "precio_mayorista": 13000.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2035",
@@ -5251,7 +5251,7 @@
    "precio_minorista": 71710.0,
    "precio_mayorista": 56500.0,
    "disponible": "si",
-   "cantidad": 0.63
+   "cantidad": 0.56
   },
   {
    "articulo": "5081",
