@@ -1,10 +1,10 @@
 {
   "resumen": {
-    "nuevos": 2,
+    "nuevos": 3,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
-    "fuera_catalogo": 59
+    "fuera_catalogo": 60
   },
   "nuevos": [
     {
@@ -12,6 +12,13 @@
       "nombre": "ACEITE DE CANNABIS EN GOTAS- 30ml",
       "rubro": "SUPLEMENTOS",
       "precio": 21780,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    },
+    {
+      "numero": "5102",
+      "nombre": "BOLSITA CONFITURA NAVIDEÑA",
+      "rubro": "AZUCAR, CACAO Y REPOSTERIA",
+      "precio": 7260,
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     },
     {
@@ -362,6 +369,13 @@
       "nombre": "MORTERO MARMOL",
       "rubro": "PALADEAR HOME",
       "precio": 24960,
+      "motivo": "No tiene la marca CATALOGO en E-Pyme. No se publica en la tienda."
+    },
+    {
+      "numero": "5101",
+      "nombre": "NUECES CONFITADAS XKILO",
+      "rubro": "AZUCAR, CACAO Y REPOSTERIA",
+      "precio": 72600,
       "motivo": "No tiene la marca CATALOGO en E-Pyme. No se publica en la tienda."
     },
     {
