@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-10T12:11:23",
+ "actualizado": "2026-12-10T12:17:21",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
- "sin_stock": 57,
+ "sin_stock": 58,
  "items": [
   {
    "articulo": "2265",
@@ -1065,8 +1065,8 @@
    "rubro": "INFUSIONES Y HIERBAS",
    "precio_minorista": 21020.0,
    "precio_mayorista": 19040.0,
-   "disponible": "si",
-   "cantidad": 4.0
+   "disponible": "no",
+   "cantidad": -2.0
   },
   {
    "articulo": "2382",
@@ -1075,7 +1075,7 @@
    "precio_minorista": 22170.0,
    "precio_mayorista": 20090.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2383",
