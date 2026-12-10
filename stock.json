@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-10T16:59:23",
+ "actualizado": "2026-12-10T17:20:26",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 615,
@@ -346,7 +346,7 @@
    "precio_minorista": 5680.0,
    "precio_mayorista": 4520.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 1.0
   },
   {
    "articulo": "2416",
@@ -670,7 +670,7 @@
    "precio_minorista": 26460.0,
    "precio_mayorista": 22570.0,
    "disponible": "si",
-   "cantidad": 11.885
+   "cantidad": 11.685
   },
   {
    "articulo": "5089",
@@ -1738,8 +1738,8 @@
    "articulo": "5028",
    "nombre": "DATILES DORADOS DE EGIPTO",
    "rubro": "DESHIDRATADOS",
-   "precio_minorista": 8800.0,
-   "precio_mayorista": 7480.0,
+   "precio_minorista": 13760.0,
+   "precio_mayorista": 11690.0,
    "disponible": "si",
    "cantidad": 9.705
   },
@@ -2875,7 +2875,7 @@
    "precio_minorista": 17510.0,
    "precio_mayorista": 14060.0,
    "disponible": "si",
-   "cantidad": 6.32
+   "cantidad": 6.22
   },
   {
    "articulo": "1366",
@@ -3028,7 +3028,7 @@
    "precio_minorista": 24990.0,
    "precio_mayorista": 22050.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "2186",
@@ -3514,7 +3514,7 @@
    "precio_minorista": 17040.0,
    "precio_mayorista": 13730.0,
    "disponible": "si",
-   "cantidad": 4.73
+   "cantidad": 4.53
   },
   {
    "articulo": "1422",
@@ -3829,7 +3829,7 @@
    "precio_minorista": 8190.0,
    "precio_mayorista": 7190.0,
    "disponible": "si",
-   "cantidad": 11.38
+   "cantidad": 11.18
   },
   {
    "articulo": "1955",
@@ -3847,7 +3847,7 @@
    "precio_minorista": 10790.0,
    "precio_mayorista": 8680.0,
    "disponible": "si",
-   "cantidad": 12.73
+   "cantidad": 12.53
   },
   {
    "articulo": "2374",
