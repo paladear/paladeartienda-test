@@ -1,10 +1,10 @@
 {
   "resumen": {
-    "nuevos": 3,
+    "nuevos": 4,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
-    "fuera_catalogo": 60
+    "fuera_catalogo": 59
   },
   "nuevos": [
     {
@@ -26,6 +26,13 @@
       "nombre": "SALSA PICANTE- CALACA 170gr",
       "rubro": "LINEA GOURMET",
       "precio": 8750,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    },
+    {
+      "numero": "2516",
+      "nombre": "VELA EN LATA MANDALA CHICA",
+      "rubro": "PALADEAR HOME",
+      "precio": 7540,
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
@@ -453,13 +460,6 @@
       "nombre": "TOSTADITAS DE ARROZ DELICEL \"SIN TACC\"",
       "rubro": "PRODUCTOS SIN TACC",
       "precio": 2000,
-      "motivo": "No tiene la marca CATALOGO en E-Pyme. No se publica en la tienda."
-    },
-    {
-      "numero": "2516",
-      "nombre": "VELA EN LATA MANDALA CHICA",
-      "rubro": "PALADEAR HOME",
-      "precio": 7320,
       "motivo": "No tiene la marca CATALOGO en E-Pyme. No se publica en la tienda."
     },
     {
