@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-11T14:02:23",
+ "actualizado": "2026-12-11T14:08:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
- "sin_stock": 59,
+ "sin_stock": 58,
  "items": [
   {
    "articulo": "2265",
@@ -2233,10 +2233,10 @@
    "articulo": "2007",
    "nombre": "GOTITAS DE CHOCO SEMIAMARGO X KG",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 16790.0,
-   "precio_mayorista": 14320.0,
-   "disponible": "no",
-   "cantidad": -0.018
+   "precio_minorista": 19140.0,
+   "precio_mayorista": 16330.0,
+   "disponible": "si",
+   "cantidad": 9.982
   },
   {
    "articulo": "1912",
