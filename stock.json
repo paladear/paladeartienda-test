@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-11T12:50:23",
+ "actualizado": "2026-12-11T13:11:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
- "sin_stock": 56,
+ "sin_stock": 57,
  "items": [
   {
    "articulo": "2265",
@@ -535,7 +535,7 @@
    "precio_minorista": 39600.0,
    "precio_mayorista": 34800.0,
    "disponible": "si",
-   "cantidad": 11.89
+   "cantidad": 11.35
   },
   {
    "articulo": "2001",
@@ -679,7 +679,7 @@
    "precio_minorista": 26460.0,
    "precio_mayorista": 22570.0,
    "disponible": "si",
-   "cantidad": 10.92
+   "cantidad": 10.805
   },
   {
    "articulo": "5089",
@@ -859,7 +859,7 @@
    "precio_minorista": 4630.0,
    "precio_mayorista": 3950.0,
    "disponible": "si",
-   "cantidad": 29.0
+   "cantidad": 26.0
   },
   {
    "articulo": "2268",
@@ -1246,7 +1246,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 12.992
+   "cantidad": 12.752
   },
   {
    "articulo": "5041",
@@ -1480,7 +1480,7 @@
    "precio_minorista": 16020.0,
    "precio_mayorista": 12880.0,
    "disponible": "si",
-   "cantidad": 3.671
+   "cantidad": 3.421
   },
   {
    "articulo": "2469",
@@ -1732,7 +1732,7 @@
    "precio_minorista": 16310.0,
    "precio_mayorista": 13050.0,
    "disponible": "si",
-   "cantidad": 1.535
+   "cantidad": 1.485
   },
   {
    "articulo": "1240",
@@ -2083,7 +2083,7 @@
    "precio_minorista": 15500.0,
    "precio_mayorista": 14000.0,
    "disponible": "si",
-   "cantidad": 1.37
+   "cantidad": 1.2
   },
   {
    "articulo": "2111",
@@ -2353,7 +2353,7 @@
    "precio_minorista": 38290.0,
    "precio_mayorista": 32670.0,
    "disponible": "si",
-   "cantidad": 8.91
+   "cantidad": 8.56
   },
   {
    "articulo": "1293",
@@ -3225,8 +3225,8 @@
    "rubro": "DULCES, MIEL Y CHOCOLATES",
    "precio_minorista": 9680.0,
    "precio_mayorista": 8510.0,
-   "disponible": "si",
-   "cantidad": 1.0
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "5065",
@@ -3496,7 +3496,7 @@
    "precio_minorista": 24140.0,
    "precio_mayorista": 19340.0,
    "disponible": "si",
-   "cantidad": 20.025
+   "cantidad": 19.71
   },
   {
    "articulo": "1426",
@@ -3694,7 +3694,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 9.5
+   "cantidad": 9.25
   },
   {
    "articulo": "1445",
@@ -3721,7 +3721,7 @@
    "precio_minorista": 21670.0,
    "precio_mayorista": 17730.0,
    "disponible": "si",
-   "cantidad": 16.839
+   "cantidad": 16.654
   },
   {
    "articulo": "1450",
@@ -3847,7 +3847,7 @@
    "precio_minorista": 4950.0,
    "precio_mayorista": 4010.0,
    "disponible": "si",
-   "cantidad": 13.73
+   "cantidad": 13.605
   },
   {
    "articulo": "1461",
@@ -4450,7 +4450,7 @@
    "precio_minorista": 13300.0,
    "precio_mayorista": 10690.0,
    "disponible": "si",
-   "cantidad": 7.611
+   "cantidad": 7.461
   },
   {
    "articulo": "1551",
@@ -4864,7 +4864,7 @@
    "precio_minorista": 28610.0,
    "precio_mayorista": 22960.0,
    "disponible": "si",
-   "cantidad": 3.665
+   "cantidad": 3.515
   },
   {
    "articulo": "2433",
