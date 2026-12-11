@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-11T11:11:25",
+ "actualizado": "2026-12-11T11:29:35",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
- "cantidad_articulos": 615,
- "sin_stock": 56,
+ "cantidad_articulos": 618,
+ "sin_stock": 57,
  "items": [
   {
    "articulo": "2265",
@@ -41,6 +41,15 @@
    "precio_mayorista": 13730.0,
    "disponible": "si",
    "cantidad": 31.0
+  },
+  {
+   "articulo": "5100",
+   "nombre": "ACEITE DE CANNABIS EN GOTAS- 30ml",
+   "rubro": "SUPLEMENTOS",
+   "precio_minorista": 21780.0,
+   "precio_mayorista": 19140.0,
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "2467",
@@ -814,7 +823,7 @@
    "precio_minorista": 9690.0,
    "precio_mayorista": 7750.0,
    "disponible": "si",
-   "cantidad": 6.0
+   "cantidad": 5.0
   },
   {
    "articulo": "1142",
@@ -1390,7 +1399,7 @@
    "precio_minorista": 19660.0,
    "precio_mayorista": 15770.0,
    "disponible": "si",
-   "cantidad": 10.02
+   "cantidad": 9.665
   },
   {
    "articulo": "1207",
@@ -1462,7 +1471,7 @@
    "precio_minorista": 27130.0,
    "precio_mayorista": 21720.0,
    "disponible": "si",
-   "cantidad": 4.508
+   "cantidad": 4.408
   },
   {
    "articulo": "1212",
@@ -1930,7 +1939,7 @@
    "precio_minorista": 4460.0,
    "precio_mayorista": 3920.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "5040",
@@ -2029,7 +2038,7 @@
    "precio_minorista": 6430.0,
    "precio_mayorista": 5180.0,
    "disponible": "si",
-   "cantidad": 9.901
+   "cantidad": 9.751
   },
   {
    "articulo": "1954",
@@ -3100,7 +3109,7 @@
    "precio_minorista": 19230.0,
    "precio_mayorista": 15430.0,
    "disponible": "si",
-   "cantidad": 6.6
+   "cantidad": 6.27
   },
   {
    "articulo": "2057",
@@ -3496,7 +3505,7 @@
    "precio_minorista": 20540.0,
    "precio_mayorista": 16490.0,
    "disponible": "si",
-   "cantidad": 9.385
+   "cantidad": 9.235
   },
   {
    "articulo": "5063",
@@ -3550,7 +3559,7 @@
    "precio_minorista": 300.0,
    "precio_mayorista": 200.0,
    "disponible": "no",
-   "cantidad": -5.0
+   "cantidad": -23.0
   },
   {
    "articulo": "2250",
@@ -3685,7 +3694,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 10.1
+   "cantidad": 9.5
   },
   {
    "articulo": "1445",
@@ -3838,7 +3847,7 @@
    "precio_minorista": 4950.0,
    "precio_mayorista": 4010.0,
    "disponible": "si",
-   "cantidad": 14.73
+   "cantidad": 13.73
   },
   {
    "articulo": "1461",
@@ -4117,7 +4126,7 @@
    "precio_minorista": 47030.0,
    "precio_mayorista": 38480.0,
    "disponible": "si",
-   "cantidad": 12.83
+   "cantidad": 12.73
   },
   {
    "articulo": "2369",
@@ -4741,6 +4750,15 @@
    "cantidad": 10.0
   },
   {
+   "articulo": "5099",
+   "nombre": "SALSA PICANTE- CALACA 170gr",
+   "rubro": "LINEA GOURMET",
+   "precio_minorista": 8750.0,
+   "precio_mayorista": 7690.0,
+   "disponible": "si",
+   "cantidad": 9.0
+  },
+  {
    "articulo": "2144",
    "nombre": "SALSA TAHINE",
    "rubro": "LINEA GOURMET",
@@ -5288,6 +5306,15 @@
    "precio_mayorista": 7470.0,
    "disponible": "si",
    "cantidad": 4.0
+  },
+  {
+   "articulo": "2516",
+   "nombre": "VELA EN LATA MANDALA CHICA",
+   "rubro": "PALADEAR HOME",
+   "precio_minorista": 7540.0,
+   "precio_mayorista": 6410.0,
+   "disponible": "si",
+   "cantidad": 9.0
   },
   {
    "articulo": "2405",
