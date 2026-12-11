@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-11T14:08:23",
+ "actualizado": "2026-12-11T14:20:21",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
- "sin_stock": 58,
+ "sin_stock": 59,
  "items": [
   {
    "articulo": "2265",
@@ -2928,8 +2928,8 @@
    "rubro": "DULCES, MIEL Y CHOCOLATES",
    "precio_minorista": 26290.0,
    "precio_mayorista": 22420.0,
-   "disponible": "si",
-   "cantidad": 0.55
+   "disponible": "no",
+   "cantidad": -3.95
   },
   {
    "articulo": "1378",
@@ -3541,7 +3541,7 @@
    "precio_minorista": 7790.0,
    "precio_mayorista": 6250.0,
    "disponible": "si",
-   "cantidad": 16.122
+   "cantidad": 15.597
   },
   {
    "articulo": "1430",
