@@ -1,6 +1,6 @@
 {
   "resumen": {
-    "nuevos": 4,
+    "nuevos": 1,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
@@ -8,31 +8,10 @@
   },
   "nuevos": [
     {
-      "numero": "5100",
-      "nombre": "ACEITE DE CANNABIS EN GOTAS- 30ml",
-      "rubro": "SUPLEMENTOS",
-      "precio": 21780,
-      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
-    },
-    {
       "numero": "5102",
       "nombre": "BOLSITA CONFITURA NAVIDEÑA",
       "rubro": "AZUCAR, CACAO Y REPOSTERIA",
       "precio": 6000,
-      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
-    },
-    {
-      "numero": "5099",
-      "nombre": "SALSA PICANTE- CALACA 170gr",
-      "rubro": "LINEA GOURMET",
-      "precio": 8750,
-      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
-    },
-    {
-      "numero": "2516",
-      "nombre": "VELA EN LATA MANDALA CHICA",
-      "rubro": "PALADEAR HOME",
-      "precio": 7540,
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
