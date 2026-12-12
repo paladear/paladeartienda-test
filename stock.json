@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-12T11:11:24",
+ "actualizado": "2026-12-12T11:23:22",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
- "sin_stock": 62,
+ "sin_stock": 63,
  "items": [
   {
    "articulo": "2265",
@@ -517,7 +517,7 @@
    "precio_minorista": 6000.0,
    "precio_mayorista": 5700.0,
    "disponible": "si",
-   "cantidad": 1.0
+   "cantidad": 6.0
   },
   {
    "articulo": "2027",
@@ -904,7 +904,7 @@
    "precio_minorista": 5060.0,
    "precio_mayorista": 4320.0,
    "disponible": "si",
-   "cantidad": 78.0
+   "cantidad": 76.0
   },
   {
    "articulo": "2506",
@@ -1002,8 +1002,8 @@
    "rubro": "SUPLEMENTOS",
    "precio_minorista": 28830.0,
    "precio_mayorista": 26970.0,
-   "disponible": "si",
-   "cantidad": 1.0
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "2326",
@@ -2083,7 +2083,7 @@
    "precio_minorista": 15500.0,
    "precio_mayorista": 14000.0,
    "disponible": "si",
-   "cantidad": 0.245
+   "cantidad": 1.29
   },
   {
    "articulo": "2111",
@@ -2443,7 +2443,7 @@
    "precio_minorista": 17330.0,
    "precio_mayorista": 15230.0,
    "disponible": "si",
-   "cantidad": 3.63
+   "cantidad": 2.63
   },
   {
    "articulo": "1306",
@@ -3937,7 +3937,7 @@
    "precio_minorista": 22500.0,
    "precio_mayorista": 21500.0,
    "disponible": "si",
-   "cantidad": 2.455
+   "cantidad": 3.135
   },
   {
    "articulo": "2397",
@@ -4171,7 +4171,7 @@
    "precio_minorista": 3900.0,
    "precio_mayorista": 3420.0,
    "disponible": "si",
-   "cantidad": 9.0
+   "cantidad": 8.0
   },
   {
    "articulo": "5027",
