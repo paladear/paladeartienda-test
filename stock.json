@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-12T10:08:29",
+ "actualizado": "2026-12-12T10:29:26",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -2656,8 +2656,8 @@
    "articulo": "5086",
    "nombre": "KEFIR DE LECHE CHICO",
    "rubro": "ACEITES Y VINAGRES",
-   "precio_minorista": 8400.0,
-   "precio_mayorista": 7139.99,
+   "precio_minorista": 8960.0,
+   "precio_mayorista": 7280.0,
    "disponible": "no",
    "cantidad": 0.0
   },
@@ -2665,8 +2665,8 @@
    "articulo": "5087",
    "nombre": "KEFIR DE LECHE GRANDE",
    "rubro": "ACEITES Y VINAGRES",
-   "precio_minorista": 10725.0,
-   "precio_mayorista": 9100.0,
+   "precio_minorista": 11520.0,
+   "precio_mayorista": 9360.0,
    "disponible": "no",
    "cantidad": 0.0
   },
@@ -3919,7 +3919,7 @@
    "precio_minorista": 8750.0,
    "precio_mayorista": 7480.0,
    "disponible": "si",
-   "cantidad": 17.0
+   "cantidad": 16.0
   },
   {
    "articulo": "5050",
@@ -3937,7 +3937,7 @@
    "precio_minorista": 22500.0,
    "precio_mayorista": 21500.0,
    "disponible": "si",
-   "cantidad": 2.555
+   "cantidad": 2.455
   },
   {
    "articulo": "2397",
@@ -4450,7 +4450,7 @@
    "precio_minorista": 13300.0,
    "precio_mayorista": 10690.0,
    "disponible": "si",
-   "cantidad": 7.361
+   "cantidad": 7.211
   },
   {
    "articulo": "1551",
