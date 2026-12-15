@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-15T12:14:23",
+ "actualizado": "2026-12-15T12:35:26",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -3001,7 +3001,7 @@
    "precio_minorista": 4650.0,
    "precio_mayorista": 3960.0,
    "disponible": "si",
-   "cantidad": 8.0
+   "cantidad": 7.0
   },
   {
    "articulo": "5030",
@@ -3118,7 +3118,7 @@
    "precio_minorista": 5600.0,
    "precio_mayorista": 4800.0,
    "disponible": "si",
-   "cantidad": 32.0
+   "cantidad": 29.0
   },
   {
    "articulo": "2468",
@@ -3181,7 +3181,7 @@
    "precio_minorista": 7650.0,
    "precio_mayorista": 6530.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2039",
@@ -3550,7 +3550,7 @@
    "precio_minorista": 12140.0,
    "precio_mayorista": 9750.0,
    "disponible": "si",
-   "cantidad": 21.455
+   "cantidad": 21.155
   },
   {
    "articulo": "5096",
@@ -3865,7 +3865,7 @@
    "precio_minorista": 7990.0,
    "precio_mayorista": 6820.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "1462",
@@ -5197,7 +5197,7 @@
    "precio_minorista": 6030.0,
    "precio_mayorista": 4870.0,
    "disponible": "si",
-   "cantidad": 12.54
+   "cantidad": 12.44
   },
   {
    "articulo": "1636",
@@ -5305,7 +5305,7 @@
    "precio_minorista": 8760.0,
    "precio_mayorista": 7470.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "2516",
@@ -5512,7 +5512,7 @@
    "precio_minorista": 7620.0,
    "precio_mayorista": 6120.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "1809",
