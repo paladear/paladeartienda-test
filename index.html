@@ -2251,7 +2251,7 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
 </style>
 <link id="palXmasCss" rel="stylesheet" href="seasonal/christmas/christmas.css?v=31">
 <link id="palXmasJuegoCss" rel="stylesheet" href="seasonal/christmas/juego-cartas.css?v=4">
-<script src="seasonal/christmas/juego-cartas.js?v=9" defer></script>
+<script src="seasonal/christmas/juego-cartas.js?v=10" defer></script>
 <!-- Temporada navideña: va escrita DIRECTO en el HTML —el CSS de arriba, la
      clase pal-christmas del body y las fotos de diciembre en el <picture>—, asi
      la pagina se pinta navideña desde el primer frame.
@@ -5192,8 +5192,57 @@ function _itemMay(it){if(it.unidad==='mix')return it.l2;if(it.unidad==='kg')retu
 
 // ─── DESCUENTO POR OFERTA DEL MES ───
 // Devuelve el % de oferta de un producto por pid (0 si no tiene)
+/* ── EL NUMERO DE CADA PRODUCTO ES SU ARTICULO ────────────────────────────────
+   Antes el pid era la POSICION en la lista: al entrar o salir un articulo se
+   corrian todos. Un carrito de ayer no reconocia sus propios productos y al
+   agregar de nuevo lo mismo quedaban DOS renglones iguales (o se sumaba al
+   producto de al lado). El numero de articulo no se mueve nunca. */
+function _pidFijo(productId,orden){
+  const n=String(productId||'');
+  return /^\d+$/.test(n)&&+n>0?+n:900000+orden;
+}
+/* Pone al dia un carrito armado con los numeros viejos y junta los repetidos. */
+function _reanclarCarrito(){
+  if(!Array.isArray(cart)||!cart.length||!PRODS.length)return false;
+  let toco=false;const out=[];
+  cart.forEach(function(it){
+    if(!it){toco=true;return;}
+    if(it.unidad==='mix'){
+      // Los ingredientes viejos tambien iban por posicion: se buscan por nombre.
+      const ings=it.mixIngreds||[];
+      if(ings.some(function(g){return g.pid>0&&g.pid<1000;})){
+        const det=String(it.mixDetalle||'').split(', ');
+        ings.forEach(function(g,i){
+          const nom=det.length===ings.length?_norm(det[i].replace(/\s+[\d.,]+\s*k?g$/i,'')):'';
+          const q=nom?PRODS.filter(function(x){return _norm(x[2])===nom;}):[];
+          g.pid=q.length===1?q[0][0]:0;
+        });
+        toco=true;
+      }
+      out.push(it);return;
+    }
+    const p=_prodDeItem(it);
+    if(p&&p[4]===it.unidad){
+      const sab=it.sabor?'-'+it.sabor:'';
+      const key=it.unidad==='kg'?p[0]+sab:p[0]+'-'+it.o+sab;
+      if(String(it.key)!==String(key)||it.pid!==p[0]){it.key=key;it.pid=p[0];it.epid=_epidDe(p);toco=true;}
+      const ya=out.find(function(x){return x.unidad===it.unidad&&String(x.key)===String(key);});
+      if(ya){
+        if(it.unidad==='kg')ya.totalG=(ya.totalG||0)+(it.totalG||0);
+        else ya.c=(ya.c||0)+(it.c||0);
+        toco=true;return;
+      }
+    }
+    out.push(it);
+  });
+  if(toco){
+    cart=out;_saveCart();
+    ['cartCount','minHeaderCartCount'].forEach(function(id){const e=document.getElementById(id);if(e)e.textContent=cart.length;});
+  }
+  return toco;
+}
 /* ── DE UN RENGLON DEL CARRITO AL PRODUCTO ────────────────────────────────────
-   El pid NO es un numero propio del producto: es su POSICION en la lista de
+   El pid NO era un numero propio del producto: era su POSICION en la lista de
    precios. Apenas se agrega o se saca un articulo, todos los de abajo se corren
    un lugar. Como el carrito queda guardado en el navegador, uno armado antes de
    ese cambio termina apuntando al producto de al lado: por eso llego un pedido
@@ -5227,7 +5276,7 @@ function _ofertaDeItem(it){
    Los mix, granolas y blends se arman con su propio precio y quedan como estan. */
 function _refrescarPreciosCarrito(){
   if(!Array.isArray(cart)||!cart.length||typeof PRODS==='undefined'||!PRODS.length)return false;
-  var toco=false;
+  var toco=_reanclarCarrito();
   cart.forEach(function(it){
     if(!it||it.unidad==='mix')return;
     var p=_prodDeItem(it);
@@ -6036,7 +6085,10 @@ function sincronizarDesdeSheets(){
       if (data && data.prods && data.prods.length && data.cats && data.cats.length) {
         CATS = data.cats;
         PRODS = data.prods;
+        // La copia guardada puede ser de cuando el numero era la posicion.
+        PRODS.forEach(function(p,i){ p[0]=_pidFijo(p[12]&&p[12].productId,i+1); });
         _MIN_BY_ID = null;
+        try{ _reanclarCarrito(); }catch(e){}
         renderCatsUI();
         renderCarruseles();
         hideLoader();
@@ -6059,7 +6111,7 @@ function sincronizarDesdeSheets(){
         if(!id||_yaEsta.has(id))return;
         filas.push(['','',n.nombre||'',String(n.precio),String(n.precio),n.rubro||'',id,'']);
       });
-      const catMap={},prodsTemp=[];let pid=1;
+      const catMap={},prodsTemp=[];let _orden=0;
       filas.forEach((cols,idx)=>{
         if(idx===0||cols.length<6)return;
         const nombre=cols[2].replace(/^"|"$/g,'');
@@ -6116,7 +6168,7 @@ function sincronizarDesdeSheets(){
         }
         const esMix=inf.mix===true;const esGranola=inf.granola===true;
         const ofertaPct=inf.oferta||0;
-        prodsTemp.push([pid++,cat.id,nombreFinal,esKg?'Granel':'Varios',esKg?'kg':'und',false,imgUrl,opts,infoText,sabores,esMix,esGranola,{productId,oferta:ofertaPct,fondo:(_fotoPanel&&_fotoPanel.fondo)||(_fb&&_fb.fondo)||'',marca:inf.marca,envase:inf.envase,sellos:inf.sellos,blend:inf.blend===true}]);
+        prodsTemp.push([_pidFijo(productId,++_orden),cat.id,nombreFinal,esKg?'Granel':'Varios',esKg?'kg':'und',false,imgUrl,opts,infoText,sabores,esMix,esGranola,{productId,oferta:ofertaPct,fondo:(_fotoPanel&&_fotoPanel.fondo)||(_fb&&_fb.fondo)||'',marca:inf.marca,envase:inf.envase,sellos:inf.sellos,blend:inf.blend===true}]);
       });
       CATS=Object.keys(RUBRO_MAP).filter(k=>catMap[RUBRO_MAP[k].id]).map(k=>RUBRO_MAP[k]);
       PRODS=prodsTemp;
@@ -9085,7 +9137,7 @@ function _coShowConfirm() {
 // lista 2 — la misma que usa el total del item, así los subtotales suman exacto.
 function _mixIngredLineas(it,esMay){
   var li=esMay?1:0;
-  if(it.mixIngreds&&it.mixIngreds.length){
+  if(it.mixIngreds&&it.mixIngreds.length&&it.mixIngreds.every(function(ing){return PRODS.some(function(x){return x[0]===ing.pid;});})){
     return it.mixIngreds.map(function(ing){
       var p=PRODS.find(function(x){return x[0]===ing.pid;});
       var nom=p?_tc(p[2]):'Producto';

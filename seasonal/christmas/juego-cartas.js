@@ -25,8 +25,8 @@
   var CFG = {
     activo: true, desde: '', hasta: '',
     minimoA: 40000, minimoB: 80000,
-    probA: { d5: 40, d10: 25, d15: 10, segui: 25 },
-    probB: { vino: 35, caja: 20, vale: 10, segui: 35 },
+    probA: { d5: 40, d10: 25, d15: 10, segui: 0 },
+    probB: { vino: 35, caja: 20, vale: 10, segui: 0 },
     vinosRestantes: 18
   };
 
@@ -83,7 +83,7 @@
   var esperar = function (ms) { return new Promise(function (r) { setTimeout(r, lento ? Math.min(ms, 120) : ms); }); };
 
   // ── configuracion ──────────────────────────────────────────────────
-  var cfgLista = fetch(CARPETA + 'juego-cartas.json', { cache: 'no-store' })
+  var cfgLista = fetch(CARPETA + 'juego-cartas.json?v=10', { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : {}; })
     .then(function (j) { for (var k in j) if (k.charAt(0) !== '_') CFG[k] = j[k]; })
     .catch(function () {});
@@ -103,10 +103,13 @@
   }
 
   // ── lo jugado ──────────────────────────────────────────────────────
-  function leer() { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
+  /* Si el navegador no deja guardar, el premio queda en memoria: no se puede
+     mostrar ganado y despues faltar en el mensaje. */
+  var enMemoria = null;
+  function leer() { if (enMemoria) return enMemoria; try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
   function guardar(nv, premio) {
     var s = leer(); s[nv] = premio; s.t = Date.now();
-    try { localStorage.setItem(CLAVE, JSON.stringify(s)); } catch (e) {}
+    try { localStorage.setItem(CLAVE, JSON.stringify(s)); } catch (e) { enMemoria = s; }
   }
 
   function pesos(nv) {
@@ -385,7 +388,7 @@
   window.palJuego = {
     alAbrirCheckout: alAbrirCheckout,
     premio: premio,
-    limpiar: function () { try { localStorage.removeItem(CLAVE); } catch (e) {} },
+    limpiar: function () { enMemoria = null; try { localStorage.removeItem(CLAVE); } catch (e) {} },
     // para probar desde la consola: palJuego.probar('A' | 'B', total)
     probar: function (nv, total) { cfgLista.then(function () { jugar(nv || 'A', total || 50000); }); }
   };
