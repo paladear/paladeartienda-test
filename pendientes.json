@@ -1,6 +1,6 @@
 {
   "resumen": {
-    "nuevos": 1,
+    "nuevos": 2,
     "renombrados": 4,
     "quitados": 1,
     "rubro_invalido": 0,
@@ -12,6 +12,13 @@
       "nombre": "BOLSITA CONFITURA NAVIDEÑA",
       "rubro": "AZUCAR, CACAO Y REPOSTERIA",
       "precio": 6000,
+      "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
+    },
+    {
+      "numero": "5103",
+      "nombre": "PERRO CALLEJERO SAUV BLANC X 750 CC",
+      "rubro": "VINOS",
+      "precio": 8900,
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
