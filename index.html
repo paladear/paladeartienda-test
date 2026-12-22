@@ -2263,21 +2263,16 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
      Para sacar la Navidad se editan esos tres lugares, como en la mayorista. -->
 <style>
 /* Botón de compartir la categoría / el filtro (va en la barra del título).
-   Copia la forma de la flechita de volver en cada contexto. */
-.filtro-activo .fa-share{flex:0 0 auto;width:38px;height:38px;border-radius:10px;padding:0;cursor:pointer;
-  display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s;
-  background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.34)}
-.filtro-activo .fa-share:hover{background:rgba(255,255,255,.3)}
-.filtro-activo .fa-share svg{width:18px;height:18px;display:block}
-.filtro-activo .fa-share.fa-share-ok{background:#e7f4ec;color:#17724a;border-color:#b9dcc6}
-body.min-redesign:not(.hv-home) .filtro-activo .fa-share{background:#e9f2f7;color:var(--azul-dark);
-  border-color:rgba(84,118,146,.25)}
-body.min-redesign:not(.hv-home) .filtro-activo .fa-share.fa-share-ok{background:#e7f4ec;color:#17724a;border-color:#b9dcc6}
-@media(min-width:768px){
-  .filtro-activo .fa-share{width:34px;height:34px;margin-bottom:1px;background:#e9f2f7;color:var(--azul-dark);
-    border:1px solid rgba(84,118,146,.25)}
-  .filtro-activo .fa-share:hover{background:#dbe8f0}
-}
+   Chico y suave a propósito: lo usa más el negocio que el cliente. Mismo
+   criterio que el ícono de copiar link de la ficha del producto. */
+.filtro-activo .fa-share,
+body.min-redesign:not(.hv-home) .filtro-activo .fa-share{flex:0 0 auto;width:28px;height:28px;padding:0;
+  border:0;border-radius:8px;background:transparent;color:var(--azul-dark);opacity:.4;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:opacity .15s,background .15s,color .15s}
+.filtro-activo .fa-share svg{width:15px;height:15px;display:block}
+.filtro-activo .fa-share:hover,.filtro-activo .fa-share:focus-visible{opacity:.85;background:rgba(84,118,146,.12)}
+.filtro-activo .fa-share.fa-share-ok,
+body.min-redesign:not(.hv-home) .filtro-activo .fa-share.fa-share-ok{opacity:1;color:#17724a;background:transparent}
 </style>
 </head>
 <body class="hv-home min-redesign pal-christmas">
