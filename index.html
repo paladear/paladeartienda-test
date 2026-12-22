@@ -2262,6 +2262,24 @@ body.fab-escondido #backToTop{transform:translateY(96px) scale(.8);opacity:0!imp
      hero viejo y recien al final el navideño. Esas eran las "capas".
      Para sacar la Navidad se editan esos tres lugares, como en la mayorista. -->
 <script src="fiestas.js?v=1" defer></script>
+<style>
+/* Botón de compartir la categoría / el filtro (va en la barra del título).
+   Copia la forma de la flechita de volver en cada contexto. */
+.filtro-activo .fa-share{flex:0 0 auto;width:38px;height:38px;border-radius:10px;padding:0;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s;
+  background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.34)}
+.filtro-activo .fa-share:hover{background:rgba(255,255,255,.3)}
+.filtro-activo .fa-share svg{width:18px;height:18px;display:block}
+.filtro-activo .fa-share.fa-share-ok{background:#e7f4ec;color:#17724a;border-color:#b9dcc6}
+body.min-redesign:not(.hv-home) .filtro-activo .fa-share{background:#e9f2f7;color:var(--azul-dark);
+  border-color:rgba(84,118,146,.25)}
+body.min-redesign:not(.hv-home) .filtro-activo .fa-share.fa-share-ok{background:#e7f4ec;color:#17724a;border-color:#b9dcc6}
+@media(min-width:768px){
+  .filtro-activo .fa-share{width:34px;height:34px;margin-bottom:1px;background:#e9f2f7;color:var(--azul-dark);
+    border:1px solid rgba(84,118,146,.25)}
+  .filtro-activo .fa-share:hover{background:#dbe8f0}
+}
+</style>
 </head>
 <body class="hv-home min-redesign pal-christmas">
 
@@ -4456,6 +4474,7 @@ function _barraFiltro(etiqueta, titulo, cuenta){
       : '') +
     '<span class="fa-txt">' + (etiqueta ? '<i>' + etiqueta + '</i>' : '') +
       '<b>' + tituloVisible + '</b>' + (subtitulo?'<span class="fa-sub">'+subtitulo+'</span>':'') + '</span>' +
+    _botonCompartirVista(etiqueta) +
     (cuenta != null ? '<span class="fa-n">' + cuenta + '</span>' : '') +
     '<button type="button" class="fa-cats" onclick="toggleCatsDropdown()" ' +
       'aria-label="Ver categorías" title="Ver categorías">' +
@@ -4463,6 +4482,61 @@ function _barraFiltro(etiqueta, titulo, cuenta){
       'stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>' +
   '</div>'+_catalogTools();
 }
+
+/* ── COMPARTIR LA CATEGORÍA O EL FILTRO QUE ESTÁS MIRANDO ──────────────────────
+   Mismo ícono de link que la ficha del producto. Sale en la barra de una
+   categoría, de un sello (Sin azúcar, Vegano...) o cuando hay filtros puestos.
+   El link apunta a categoria/<rubro>/ o filtro/<sello>/: son páginas de paso
+   con su propia foto, porque WhatsApp arma la vista previa leyendo el HTML y no
+   ejecuta el filtro. Al abrirlas te traen acá con lo mismo puesto. */
+const _ICONO_LINK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg>';
+function _botonCompartirVista(etiqueta){
+  var hayFiltros=CATALOG_UI_SEALS.length>0;
+  if(!(etiqueta==='Categoría'||etiqueta==='Sello'||(!etiqueta&&hayFiltros)))return'';
+  return '<button type="button" class="fa-share" onclick="compartirVista(this)" '+
+    'aria-label="Compartir el link de esta lista" title="Compartir el link de esta lista">'+_ICONO_LINK+'</button>';
+}
+function _linkDeLaVista(){
+  var base=location.origin+_BASE_TIENDA;
+  var filtros=CATALOG_UI_SEALS.filter(function(id){return SELLOS_TIENDA.some(function(x){return x.id===id;});});
+  var extra=function(lista){return lista.length?'?filtros='+lista.join(','):'';};
+  if(activeCatId){
+    var c=CATS.find(function(x){return x.id===activeCatId;});
+    if(c)return {url:base+'categoria/'+_slugPal(c.n)+'/'+extra(filtros), titulo:c.n};
+  }
+  var sid=SELLO_ACTIVO||filtros[0]||null;
+  var s=sid?SELLOS_TIENDA.find(function(x){return x.id===sid;}):null;
+  if(s){
+    return {url:base+'filtro/'+_slugPal(s.chip)+'/'+extra(filtros.filter(function(f){return f!==sid;})),
+            titulo:'productos '+s.chip.toLowerCase()};
+  }
+  return {url:_linkDeLaTienda(), titulo:'el catálogo'};
+}
+async function compartirVista(btn){
+  var v=_linkDeLaVista();
+  function marcar(){ if(btn){ btn.classList.add('fa-share-ok'); setTimeout(function(){btn.classList.remove('fa-share-ok');},1400); } }
+  // En el celular, el menú de compartir del teléfono (WhatsApp y todo lo demás).
+  // En la compu, se copia el link: ahí ese menú casi nunca trae WhatsApp.
+  var tactil=window.matchMedia&&window.matchMedia('(pointer: coarse)').matches;
+  if(tactil&&navigator.share){
+    try{ await navigator.share({title:'Paladear Mercado de Sabores', text:'Mirá '+v.titulo+' en Paladear', url:v.url}); marcar(); return; }
+    catch(e){ if(e&&e.name==='AbortError')return; }
+  }
+  var ok=false;
+  try{ await navigator.clipboard.writeText(v.url); ok=true; }
+  catch(e){
+    try{
+      var ta=document.createElement('textarea');
+      ta.value=v.url; ta.setAttribute('readonly','');
+      ta.style.cssText='position:fixed;top:0;left:0;opacity:0';
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,v.url.length);
+      ok=document.execCommand('copy'); document.body.removeChild(ta);
+    }catch(e2){ ok=false; }
+  }
+  if(ok)marcar();
+  _avisoCompartir(ok?'Link copiado':v.url);
+}
+window.compartirVista=compartirVista;
 
 /* Saca cualquier filtro y muestra el catálogo entero. */
 function verTodoElCatalogo(){
@@ -6449,9 +6523,9 @@ function _marcarURL(u){
 function _linkDirecto(){
   try{
     var q=new URLSearchParams(location.search);
-    var prod=q.get('producto'), cat=q.get('categoria');
-    if(!prod && !cat) return null;
-    return {producto:prod||'', categoria:cat||'', agregar:q.get('agregar')||''};
+    var prod=q.get('producto'), cat=q.get('categoria'), sello=q.get('sello');
+    if(!prod && !cat && !sello) return null;
+    return {producto:prod||'', categoria:cat||'', sello:sello||'', filtros:q.get('filtros')||'', agregar:q.get('agregar')||''};
   }catch(e){ return null; }
 }
 /* El botón "Agregar al carrito" de la página del producto NO escribe el carrito:
@@ -6501,12 +6575,22 @@ function _abrirDesdeURL(){
           return;
         }
       }
+      // Filtros que vienen en el link compartido (?filtros=sinazucar,vegano): se
+      // ponen antes de abrir la categoría o el sello, y sólo los que existen.
+      var _filtrosLink=String(pedido.filtros||'').split(',').filter(function(id){
+        return SELLOS_TIENDA.some(function(x){return x.id===id;});
+      });
+      if(_filtrosLink.length) CATALOG_UI_SEALS=_filtrosLink;
       if(pedido.categoria){
         var c=(typeof CATS!=='undefined'?CATS:[]).filter(function(x){
           return _slugPal(x.n)===pedido.categoria;
         })[0];
         if(c){ window.switchTab('minorista'); selectCat(c.id); return; }
       }
+      if(pedido.sello && SELLOS_TIENDA.some(function(x){return x.id===pedido.sello;})){
+        window.switchTab('minorista'); filtrarSello(pedido.sello); return;
+      }
+      if(_filtrosLink.length){ window.switchTab('minorista'); _catalogRefresh(); return; }
       // Si el producto ya no está en el catálogo no se rompe nada: queda la
       // tienda abierta como en una visita normal.
     }catch(e){ console.warn('[enlace directo]', e); }

@@ -308,7 +308,10 @@ ${barra(BASE)}
 </div>
 <p class="pd-pie">Paladear Mercado de Sabores · Pueyrredón 588, Mendoza · <a href="${BASE}">Ver toda la tienda</a></p>
 </section>`;
-  return pagina({title:titulo, desc:descMeta, canonical:url, image:BASE+'og-image.jpg', body, schema});
+  // Cada rubro con su propia foto al compartir el link (og/cat-<rubro>.jpg, la
+  // arma el mismo diseño que las páginas de categoria/). Si falta, la general.
+  const fotoRubro = existsSync(path.join(SALIDA,'og','cat-'+rubroSlug+'.jpg')) ? 'og/cat-'+rubroSlug+'.jpg' : 'og-image-v2.jpg';
+  return pagina({title:titulo, desc:descMeta, canonical:url, image:BASE+fotoRubro, body, schema});
 }
 
 // ───────────────────────────────────────────────────────────────
