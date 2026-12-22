@@ -11321,6 +11321,9 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
 /* Popup navideño del juego de cartas. Sólo en el inicio y una vez por visitante,
    igual que el tutorial al que reemplaza este mes. */
 (function(){
+  /* Va acá arriba porque la usan mostrar() y arrancar(): adentro de arrancar(),
+     mostrar() no la veía, la marca no se guardaba y el popup salía en cada visita. */
+  var CLAVE=(typeof window._LS==='function')?window._LS('pal_popup_navidad_v1'):'pal_popup_navidad_v1';
   function mostrar(){
     if(document.getElementById('pxpop'))return;
     var ov=document.createElement('div');
@@ -11374,7 +11377,6 @@ body.min-redesign:not(.hv-home):not(.hv-ofertas):not(.hv-favoritos) #mainContain
     var tut=document.getElementById('tutbOverlay');
     if(tut)tut.id='tutbOverlay-pausa-navidad';
 
-    var CLAVE=(typeof window._LS==='function')?window._LS('pal_popup_navidad_v1'):'pal_popup_navidad_v1';
     try{ if(localStorage.getItem(CLAVE))return; }catch(e){}
     if(!document.body.classList.contains('hv-home'))return;
 
