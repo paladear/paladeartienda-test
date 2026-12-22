@@ -1882,6 +1882,8 @@ input[type=search]{-webkit-appearance:none;appearance:none}
 .min-redesign .min-header-search .compact-search{height:48px;border-radius:999px;padding:0 50px;font-size:14px;background:#fff;color:#173d5f;box-shadow:none}
 .min-redesign .min-header-search .compact-search:focus{box-shadow:0 0 0 3px rgba(221,238,249,.36)}
 .min-redesign .min-header-search .search-suggestions{top:calc(100% + 9px);z-index:30}
+/* En compu la botonera (Home, Productos...) tapaba las sugerencias: mientras estan abiertas el buscador pasa adelante. */
+.header-inner:has(.search-suggestions.active){z-index:6}
 .compact-search-clear{display:none;position:absolute;right:14px;top:50%;transform:translateY(-50%);z-index:4;width:28px;height:28px;border:0;border-radius:999px;background:rgba(40,91,131,.10);color:#285b83;font-size:20px;line-height:1;font-weight:700;align-items:center;justify-content:center;cursor:pointer;font-family:Arial,sans-serif;padding:0}
 .compact-search-clear.visible{display:flex}
 .compact-search-clear:hover{background:rgba(40,91,131,.18)}
@@ -9739,10 +9741,11 @@ window.copiarLinkParaNavegador = function() {
     var dismissedIAB = 0;
     try { dismissedIAB = parseInt(localStorage.getItem(_LS('paladear_iab_dismissed')) || '0', 10); } catch(e){}
     // Re-mostrar si pasaron más de 24h del dismiss
-    if (Date.now() - dismissedIAB > 86400000) {
+    if (!dismissedIAB) {   // una sola vez por dispositivo
       setTimeout(function() {
         var el = document.getElementById('iabWarning');
         if (el) el.classList.remove('hidden');
+        try { localStorage.setItem(_LS('paladear_iab_dismissed'), Date.now()); } catch(e){}
       }, 2000);
     }
     return; // Si está en in-app browser, no mostrar el helper de Safari encima
