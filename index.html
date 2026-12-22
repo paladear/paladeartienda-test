@@ -5943,7 +5943,7 @@ function responderChat(msg){
   if(/envio|enviar|delivery|despacho|mando|mandar|entrega|reparto/.test(t))
     return '🚚 Envíos a domicilio\n\n📍 Ciudad, Godoy Cruz y Guaymallén:\n• $5.000 de envío\n• SIN CARGO en pedidos de más de $40.000\n\n📍 Luján de Cuyo, Maipú y Las Heras:\n• $7.000 de envío, también en pedidos grandes\n\n📍 Resto de Mendoza y otras provincias:\n• Se cotiza según el destino: escribinos y te pasamos el costo\n\nEl costo del envío te queda a la vista en el checkout, antes de mandar el pedido.\n\nTambién podés retirar en el local sin costo:\nPueyrredón 588, Mendoza.';
   if(/metodo.*pago|medio.*pago|como.*pagar|abonar|pagar|transferencia|efectivo|tarjeta|mercado.*pago|mp|qr/.test(t)||t==='¿qué métodos de pago aceptan?')
-    return '💳 Métodos de pago\n\n📍 En el local:\n• Efectivo (5% de descuento)\n• Tarjetas de crédito y débito\n• Mercado Pago o MODO\n\n🚚 Envíos a domicilio:\n• Transferencia bancaria: te pasamos el alias por WhatsApp\n• Podés transferir desde Mercado Pago, tu banco o tu billetera virtual\n• ¿Necesitás pagar de otra forma? Consultanos disponibilidad por WhatsApp: +549 261 651 2823';
+    return '💳 Métodos de pago\n\n📍 En el local:\n• Efectivo (5% de descuento)\n• Tarjetas de crédito y débito\n• Mercado Pago o MODO\n\n🚚 Envíos a domicilio:\n• Transferencia bancaria: te pasamos el alias por WhatsApp\n• Podés transferir desde Mercado Pago, tu banco o tu billetera virtual';
   if(/horario|hora|abren|abrir|cuando|dias|abre|cierra/.test(t))
     return 'Nuestros horarios son:\n\n🛒 Lunes a Sábados · 10:00 a 20:00 hs\nPueyrredón 588, Mendoza\n\nTambién podés hacer tu pedido online las 24hs por este catálogo.';
   if(/direccion|ubicacion|donde|local|tienda|lugar|mapa/.test(t))
@@ -10101,7 +10101,6 @@ window.copiarLinkParaNavegador = function() {
         <div class="co-field" style="margin-top:2px">
           <label>Forma de pago</label>
           <div class="co-pago-nota" style="margin:0"><b>Transferencia bancaria</b><br>Te pasamos el alias por WhatsApp. Podés transferir desde Mercado Pago, tu banco o tu billetera virtual.</div>
-          <p style="font-size:13px;line-height:1.45;color:var(--fg);margin:10px 2px 0">¿Necesitás pagar de otra forma? <a href="https://wa.me/5492616512823?text=Hola%2C%20quiero%20hacer%20un%20pedido%20con%20env%C3%ADo.%20%C2%BFHay%20disponible%20otra%20forma%20de%20pago%3F" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:6px 0;color:inherit;font-weight:700;text-decoration:underline">Consultanos disponibilidad por WhatsApp</a></p>
         </div>
         <!-- Desglose del envío: se calcula con la localidad y el total del pedido. -->
         <div class="co-env-box" id="coEnvioBox"></div>
