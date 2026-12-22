@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-22T12:53:25",
+ "actualizado": "2026-12-22T13:14:25",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -364,7 +364,7 @@
    "precio_minorista": 10000.0,
    "precio_mayorista": 7940.0,
    "disponible": "si",
-   "cantidad": 8.0
+   "cantidad": 7.0
   },
   {
    "articulo": "1066",
@@ -517,7 +517,7 @@
    "precio_minorista": 6000.0,
    "precio_mayorista": 5700.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2027",
@@ -532,8 +532,8 @@
    "articulo": "1842",
    "nombre": "ALMENDRA NONPAREIL X KG",
    "rubro": "FRUTOS SECOS",
-   "precio_minorista": 39600.0,
-   "precio_mayorista": 34800.0,
+   "precio_minorista": 40610.0,
+   "precio_mayorista": 35690.0,
    "disponible": "si",
    "cantidad": 19.53
   },
@@ -1354,7 +1354,7 @@
    "precio_minorista": 2100.0,
    "precio_mayorista": 1840.0,
    "disponible": "si",
-   "cantidad": 51.0
+   "cantidad": 50.0
   },
   {
    "articulo": "2159",
@@ -2440,8 +2440,8 @@
    "articulo": "4466",
    "nombre": "HARINA DE NUEZ",
    "rubro": "HARINAS",
-   "precio_minorista": 17330.0,
-   "precio_mayorista": 15230.0,
+   "precio_minorista": 22530.0,
+   "precio_mayorista": 19800.0,
    "disponible": "si",
    "cantidad": 4.56
   },
@@ -2695,7 +2695,7 @@
    "precio_minorista": 6320.0,
    "precio_mayorista": 5510.0,
    "disponible": "si",
-   "cantidad": 16.0
+   "cantidad": 15.0
   },
   {
    "articulo": "2447",
@@ -3394,8 +3394,8 @@
    "articulo": "1406",
    "nombre": "MIEL DE ABEJA X 1 kg \"MONTE NATURAL\" - JALEA",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 7820.0,
-   "precio_mayorista": 6260.0,
+   "precio_minorista": 10290.0,
+   "precio_mayorista": 8240.0,
    "disponible": "si",
    "cantidad": 14.0
   },
@@ -3403,8 +3403,8 @@
    "articulo": "1408",
    "nombre": "MIEL DE ABEJA X 250 g \"MONTE NATURAL\" - JALEA",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 3500.0,
-   "precio_mayorista": 2810.0,
+   "precio_minorista": 4620.0,
+   "precio_mayorista": 3710.0,
    "disponible": "si",
    "cantidad": 30.0
   },
@@ -3412,8 +3412,8 @@
    "articulo": "1410",
    "nombre": "MIEL DE ABEJA X 500 g \"MONTE NATURAL\" - JALEA",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 4990.0,
-   "precio_mayorista": 3990.0,
+   "precio_minorista": 6600.0,
+   "precio_mayorista": 5280.0,
    "disponible": "si",
    "cantidad": 17.0
   },
@@ -3505,7 +3505,7 @@
    "precio_minorista": 20540.0,
    "precio_mayorista": 16490.0,
    "disponible": "si",
-   "cantidad": 10.405
+   "cantidad": 9.92
   },
   {
    "articulo": "5063",
@@ -3721,7 +3721,7 @@
    "precio_minorista": 21670.0,
    "precio_mayorista": 17730.0,
    "disponible": "si",
-   "cantidad": 12.01
+   "cantidad": 10.95
   },
   {
    "articulo": "1450",
@@ -3835,8 +3835,8 @@
    "articulo": "4456",
    "nombre": "PASAS MOROCHA JUMBO X KG",
    "rubro": "DESHIDRATADOS",
-   "precio_minorista": 8190.0,
-   "precio_mayorista": 7190.0,
+   "precio_minorista": 9540.0,
+   "precio_mayorista": 8380.0,
    "disponible": "si",
    "cantidad": 9.33
   },
@@ -3844,8 +3844,8 @@
    "articulo": "1955",
    "nombre": "PASAS MOROCHAS FLAME SIN SEMILLA X KG",
    "rubro": "DESHIDRATADOS",
-   "precio_minorista": 4950.0,
-   "precio_mayorista": 4010.0,
+   "precio_minorista": 5220.0,
+   "precio_mayorista": 4230.0,
    "disponible": "si",
    "cantidad": 10.96
   },
@@ -4132,8 +4132,8 @@
    "articulo": "2369",
    "nombre": "PISTACHOS NATURALES SIN CÁCARA X KG",
    "rubro": "FRUTOS SECOS",
-   "precio_minorista": 99760.0,
-   "precio_mayorista": 81630.0,
+   "precio_minorista": 107580.0,
+   "precio_mayorista": 88030.0,
    "disponible": "si",
    "cantidad": 8.815
   },
