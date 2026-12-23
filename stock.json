@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-23T16:38:29",
+ "actualizado": "2026-12-23T16:59:24",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -4771,8 +4771,8 @@
    "articulo": "1575",
    "nombre": "SALSA TERIYAKI X 250 CC",
    "rubro": "LINEA GOURMET",
-   "precio_minorista": 11780.0,
-   "precio_mayorista": 9510.0,
+   "precio_minorista": 6380.0,
+   "precio_mayorista": 5150.0,
    "disponible": "si",
    "cantidad": 1.0
   },
