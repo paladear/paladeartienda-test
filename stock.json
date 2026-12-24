@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-24T12:32:21",
+ "actualizado": "2026-12-24T12:53:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -544,7 +544,7 @@
    "precio_minorista": 51590.0,
    "precio_mayorista": 44010.0,
    "disponible": "si",
-   "cantidad": 2.605
+   "cantidad": 2.405
   },
   {
    "articulo": "1113",
@@ -661,7 +661,7 @@
    "precio_minorista": 38330.0,
    "precio_mayorista": 32690.0,
    "disponible": "si",
-   "cantidad": 3.27
+   "cantidad": 3.07
   },
   {
    "articulo": "1126",
@@ -679,7 +679,7 @@
    "precio_minorista": 26460.0,
    "precio_mayorista": 22570.0,
    "disponible": "si",
-   "cantidad": 13.605
+   "cantidad": 13.485
   },
   {
    "articulo": "5089",
@@ -733,7 +733,7 @@
    "precio_minorista": 43920.0,
    "precio_mayorista": 37470.0,
    "disponible": "si",
-   "cantidad": 1.89
+   "cantidad": 1.69
   },
   {
    "articulo": "1134",
@@ -877,7 +877,7 @@
    "precio_minorista": 4370.0,
    "precio_mayorista": 3730.0,
    "disponible": "si",
-   "cantidad": 25.0
+   "cantidad": 24.0
   },
   {
    "articulo": "2103",
@@ -1066,7 +1066,7 @@
    "precio_minorista": 38990.0,
    "precio_mayorista": 31270.0,
    "disponible": "si",
-   "cantidad": 8.785
+   "cantidad": 8.635
   },
   {
    "articulo": "2381",
@@ -1372,7 +1372,7 @@
    "precio_minorista": 55460.0,
    "precio_mayorista": 47300.0,
    "disponible": "si",
-   "cantidad": 2.995
+   "cantidad": 2.935
   },
   {
    "articulo": "1204",
@@ -1480,7 +1480,7 @@
    "precio_minorista": 16020.0,
    "precio_mayorista": 12880.0,
    "disponible": "si",
-   "cantidad": 6.655
+   "cantidad": 6.405
   },
   {
    "articulo": "2469",
@@ -2083,7 +2083,7 @@
    "precio_minorista": 15500.0,
    "precio_mayorista": 14000.0,
    "disponible": "si",
-   "cantidad": 2.56
+   "cantidad": 2.245
   },
   {
    "articulo": "2111",
@@ -2101,7 +2101,7 @@
    "precio_minorista": 3500.0,
    "precio_mayorista": 3070.0,
    "disponible": "si",
-   "cantidad": 11.0
+   "cantidad": 10.0
   },
   {
    "articulo": "2101",
@@ -2353,7 +2353,7 @@
    "precio_minorista": 38290.0,
    "precio_mayorista": 32670.0,
    "disponible": "si",
-   "cantidad": 7.62
+   "cantidad": 7.1
   },
   {
    "articulo": "1293",
@@ -2650,7 +2650,7 @@
    "precio_minorista": 5440.0,
    "precio_mayorista": 4640.0,
    "disponible": "si",
-   "cantidad": 18.0
+   "cantidad": 16.0
   },
   {
    "articulo": "5086",
@@ -2929,7 +2929,7 @@
    "precio_minorista": 26290.0,
    "precio_mayorista": 22420.0,
    "disponible": "si",
-   "cantidad": 2.52
+   "cantidad": 2.32
   },
   {
    "articulo": "1378",
@@ -3496,7 +3496,7 @@
    "precio_minorista": 24140.0,
    "precio_mayorista": 19340.0,
    "disponible": "si",
-   "cantidad": 16.55
+   "cantidad": 16.24
   },
   {
    "articulo": "1426",
@@ -3550,7 +3550,7 @@
    "precio_minorista": 12140.0,
    "precio_mayorista": 9750.0,
    "disponible": "si",
-   "cantidad": 15.725
+   "cantidad": 15.559
   },
   {
    "articulo": "5096",
@@ -3703,7 +3703,7 @@
    "precio_minorista": 19940.0,
    "precio_mayorista": 16310.0,
    "disponible": "si",
-   "cantidad": 9.505
+   "cantidad": 9.35
   },
   {
    "articulo": "4453",
@@ -3820,7 +3820,7 @@
    "precio_minorista": 32050.0,
    "precio_mayorista": 27360.0,
    "disponible": "si",
-   "cantidad": 2.21
+   "cantidad": 2.01
   },
   {
    "articulo": "2440",
@@ -3838,7 +3838,7 @@
    "precio_minorista": 9540.0,
    "precio_mayorista": 8380.0,
    "disponible": "si",
-   "cantidad": 6.445
+   "cantidad": 6.325
   },
   {
    "articulo": "1955",
@@ -3856,7 +3856,7 @@
    "precio_minorista": 10790.0,
    "precio_mayorista": 8680.0,
    "disponible": "si",
-   "cantidad": 10.685
+   "cantidad": 10.44
   },
   {
    "articulo": "2374",
@@ -4612,7 +4612,7 @@
    "precio_minorista": 3840.0,
    "precio_mayorista": 3270.0,
    "disponible": "si",
-   "cantidad": 31.0
+   "cantidad": 30.0
   },
   {
    "articulo": "2329",
@@ -5197,7 +5197,7 @@
    "precio_minorista": 6030.0,
    "precio_mayorista": 4870.0,
    "disponible": "si",
-   "cantidad": 6.035
+   "cantidad": 5.785
   },
   {
    "articulo": "1636",
@@ -5332,7 +5332,7 @@
    "precio_minorista": 8670.0,
    "precio_mayorista": 7410.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "1637",
