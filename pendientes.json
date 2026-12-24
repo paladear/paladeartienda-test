@@ -1,7 +1,7 @@
 {
   "resumen": {
     "nuevos": 2,
-    "renombrados": 4,
+    "renombrados": 0,
     "quitados": 1,
     "rubro_invalido": 0,
     "fuera_catalogo": 60
@@ -22,32 +22,7 @@
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
-  "renombrados": [
-    {
-      "numero": "2265",
-      "nombre_publicado": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 200",
-      "nombre_nuevo": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 200cc",
-      "rubro": "ACEITES Y VINAGRES"
-    },
-    {
-      "numero": "2141",
-      "nombre_publicado": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 360 G",
-      "nombre_nuevo": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 360cc",
-      "rubro": "ACEITES Y VINAGRES"
-    },
-    {
-      "numero": "2142",
-      "nombre_publicado": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 200 g",
-      "nombre_nuevo": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 200cc",
-      "rubro": "ACEITES Y VINAGRES"
-    },
-    {
-      "numero": "2266",
-      "nombre_publicado": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 360 g",
-      "nombre_nuevo": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 360cc",
-      "rubro": "ACEITES Y VINAGRES"
-    }
-  ],
+  "renombrados": [],
   "quitados": [
     {
       "numero": "2222",
