@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-23T20:53:21",
+ "actualizado": "2026-12-24T08:57:21",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -8,7 +8,7 @@
  "items": [
   {
    "articulo": "2265",
-   "nombre": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 200",
+   "nombre": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 200cc",
    "rubro": "ACEITES Y VINAGRES",
    "precio_minorista": 6010.0,
    "precio_mayorista": 4810.0,
@@ -17,7 +17,7 @@
   },
   {
    "articulo": "2141",
-   "nombre": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 360 G",
+   "nombre": "ACEITE COCO NEUTRO ENTRENUTS \"SIN TACC\" x 360cc",
    "rubro": "ACEITES Y VINAGRES",
    "precio_minorista": 8230.0,
    "precio_mayorista": 6590.0,
@@ -26,7 +26,7 @@
   },
   {
    "articulo": "2142",
-   "nombre": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 200 g",
+   "nombre": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 200cc",
    "rubro": "ACEITES Y VINAGRES",
    "precio_minorista": 10320.0,
    "precio_mayorista": 8250.0,
@@ -35,7 +35,7 @@
   },
   {
    "articulo": "2266",
-   "nombre": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 360 g",
+   "nombre": "ACEITE COCO VIRGEN ENTRENUTS \"SIN TACC\" X 360cc",
    "rubro": "ACEITES Y VINAGRES",
    "precio_minorista": 17160.0,
    "precio_mayorista": 13730.0,
@@ -1084,7 +1084,7 @@
    "precio_minorista": 23690.0,
    "precio_mayorista": 21400.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2383",
@@ -2137,7 +2137,7 @@
    "precio_minorista": 11940.0,
    "precio_mayorista": 9590.0,
    "disponible": "si",
-   "cantidad": 2.7
+   "cantidad": 2.52
   },
   {
    "articulo": "1702",
