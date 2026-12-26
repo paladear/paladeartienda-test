@@ -1,7 +1,7 @@
 {
   "resumen": {
     "nuevos": 2,
-    "renombrados": 2,
+    "renombrados": 0,
     "quitados": 1,
     "rubro_invalido": 0,
     "fuera_catalogo": 60
@@ -22,20 +22,7 @@
       "motivo": "Producto nuevo en CATALOGO. No se publica hasta cargarle ficha y foto."
     }
   ],
-  "renombrados": [
-    {
-      "numero": "2354",
-      "nombre_publicado": "GALLETITAS DELICEL (SIN TACC) x 150 g",
-      "nombre_nuevo": "GALLETITAS DELICEL (SIN TACC) x 200g",
-      "rubro": "PRODUCTOS SIN TACC"
-    },
-    {
-      "numero": "5062",
-      "nombre_publicado": "KIMCHI MORADO 300GR",
-      "nombre_nuevo": "KIMCHI MORADO 310GR",
-      "rubro": "LINEA GOURMET"
-    }
-  ],
+  "renombrados": [],
   "quitados": [
     {
       "numero": "2222",
