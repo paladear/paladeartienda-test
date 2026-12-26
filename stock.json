@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-26T12:59:36",
+ "actualizado": "2026-12-26T13:20:25",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 618,
@@ -1786,7 +1786,7 @@
    "precio_minorista": 12220.0,
    "precio_mayorista": 9770.0,
    "disponible": "si",
-   "cantidad": 1.05
+   "cantidad": 0.995
   },
   {
    "articulo": "2400",
@@ -2096,7 +2096,7 @@
   },
   {
    "articulo": "2354",
-   "nombre": "GALLETITAS DELICEL (SIN TACC) x 150 g",
+   "nombre": "GALLETITAS DELICEL (SIN TACC) x 200g",
    "rubro": "PRODUCTOS SIN TACC",
    "precio_minorista": 3500.0,
    "precio_mayorista": 3070.0,
@@ -2672,7 +2672,7 @@
   },
   {
    "articulo": "5062",
-   "nombre": "KIMCHI MORADO 300GR",
+   "nombre": "KIMCHI MORADO 310GR",
    "rubro": "LINEA GOURMET",
    "precio_minorista": 8750.0,
    "precio_mayorista": 6900.0,
@@ -3703,7 +3703,7 @@
    "precio_minorista": 19940.0,
    "precio_mayorista": 16310.0,
    "disponible": "si",
-   "cantidad": 8.175
+   "cantidad": 8.015
   },
   {
    "articulo": "4453",
@@ -4477,7 +4477,7 @@
    "precio_minorista": 2880.0,
    "precio_mayorista": 2400.0,
    "disponible": "si",
-   "cantidad": 8.0
+   "cantidad": 7.0
   },
   {
    "articulo": "2113",
