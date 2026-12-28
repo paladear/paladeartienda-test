@@ -1,9 +1,9 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-28T16:35:24",
+ "actualizado": "2026-12-28T16:44:39",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
- "cantidad_articulos": 618,
+ "cantidad_articulos": 619,
  "sin_stock": 71,
  "items": [
   {
@@ -1372,7 +1372,7 @@
    "precio_minorista": 55460.0,
    "precio_mayorista": 47300.0,
    "disponible": "si",
-   "cantidad": 2.72
+   "cantidad": 2.62
   },
   {
    "articulo": "1204",
@@ -1750,7 +1750,7 @@
    "precio_minorista": 13760.0,
    "precio_mayorista": 11690.0,
    "disponible": "si",
-   "cantidad": 0.6
+   "cantidad": 0.27
   },
   {
    "articulo": "2126",
@@ -3992,6 +3992,15 @@
    "precio_mayorista": 7850.0,
    "disponible": "si",
    "cantidad": 5.0
+  },
+  {
+   "articulo": "5103",
+   "nombre": "PERRO CALLEJERO SAUV BLANC X 750 CC",
+   "rubro": "VINOS",
+   "precio_minorista": 8900.0,
+   "precio_mayorista": 7400.0,
+   "disponible": "si",
+   "cantidad": 10.0
   },
   {
    "articulo": "1495",
