@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-28T18:26:26",
+ "actualizado": "2026-12-28T18:47:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 620,
@@ -1246,7 +1246,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 12.43
+   "cantidad": 12.32
   },
   {
    "articulo": "5041",
@@ -2137,7 +2137,7 @@
    "precio_minorista": 11940.0,
    "precio_mayorista": 9590.0,
    "disponible": "si",
-   "cantidad": 1.72
+   "cantidad": 0.02
   },
   {
    "articulo": "1702",
@@ -3046,7 +3046,7 @@
    "precio_minorista": 19550.0,
    "precio_mayorista": 16680.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 1.0
   },
   {
    "articulo": "2088",
@@ -3208,7 +3208,7 @@
    "precio_minorista": 27940.0,
    "precio_mayorista": 22380.0,
    "disponible": "si",
-   "cantidad": 1.8
+   "cantidad": 1.77
   },
   {
    "articulo": "2308",
@@ -3367,19 +3367,19 @@
    "articulo": "2271",
    "nombre": "MIEL BATIDA \"GOTAS DE ORO\" X250GR",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 4750.0,
-   "precio_mayorista": 4050.0,
+   "precio_minorista": 5210.0,
+   "precio_mayorista": 4440.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 20.0
   },
   {
    "articulo": "2171",
    "nombre": "MIEL BATIDA \"GOTAS DE ORO\" X500GR",
    "rubro": "DULCES, MIEL Y CHOCOLATES",
-   "precio_minorista": 7970.0,
-   "precio_mayorista": 6800.0,
+   "precio_minorista": 8570.0,
+   "precio_mayorista": 7310.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 18.0
   },
   {
    "articulo": "2285",
@@ -3694,7 +3694,7 @@
    "precio_minorista": 18440.0,
    "precio_mayorista": 15080.0,
    "disponible": "si",
-   "cantidad": 14.915
+   "cantidad": 14.565
   },
   {
    "articulo": "1445",
@@ -3721,7 +3721,7 @@
    "precio_minorista": 21670.0,
    "precio_mayorista": 17730.0,
    "disponible": "si",
-   "cantidad": 6.56
+   "cantidad": 6.46
   },
   {
    "articulo": "1450",
@@ -4855,7 +4855,7 @@
    "precio_minorista": 7400.0,
    "precio_mayorista": 5970.0,
    "disponible": "si",
-   "cantidad": 9.52
+   "cantidad": 9.23
   },
   {
    "articulo": "1585",
@@ -4882,7 +4882,7 @@
    "precio_minorista": 28610.0,
    "precio_mayorista": 22960.0,
    "disponible": "si",
-   "cantidad": 9.285
+   "cantidad": 9.17
   },
   {
    "articulo": "2433",
@@ -5188,7 +5188,7 @@
    "precio_minorista": 4640.0,
    "precio_mayorista": 3710.0,
    "disponible": "si",
-   "cantidad": 3.21
+   "cantidad": 2.84
   },
   {
    "articulo": "2379",
