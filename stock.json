@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-29T13:11:25",
+ "actualizado": "2026-12-29T13:32:25",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 620,
@@ -67,7 +67,7 @@
    "precio_minorista": 10650.0,
    "precio_mayorista": 9080.0,
    "disponible": "no",
-   "cantidad": 0.0
+   "cantidad": -1.0
   },
   {
    "articulo": "2387",
@@ -751,7 +751,7 @@
    "precio_minorista": 3900.0,
    "precio_mayorista": 3120.0,
    "disponible": "si",
-   "cantidad": 8.7
+   "cantidad": 8.5
   },
   {
    "articulo": "2509",
@@ -877,7 +877,7 @@
    "precio_minorista": 4370.0,
    "precio_mayorista": 3730.0,
    "disponible": "si",
-   "cantidad": 24.0
+   "cantidad": 23.0
   },
   {
    "articulo": "2103",
@@ -3001,7 +3001,7 @@
    "precio_minorista": 4650.0,
    "precio_mayorista": 3960.0,
    "disponible": "si",
-   "cantidad": 30.0
+   "cantidad": 29.0
   },
   {
    "articulo": "5030",
@@ -3235,7 +3235,7 @@
    "precio_minorista": 10880.0,
    "precio_mayorista": 8570.0,
    "disponible": "si",
-   "cantidad": 5.0
+   "cantidad": 4.0
   },
   {
    "articulo": "2123",
@@ -3379,7 +3379,7 @@
    "precio_minorista": 8570.0,
    "precio_mayorista": 7310.0,
    "disponible": "si",
-   "cantidad": 18.0
+   "cantidad": 17.0
   },
   {
    "articulo": "2285",
@@ -3469,7 +3469,7 @@
    "precio_minorista": 10430.0,
    "precio_mayorista": 8380.0,
    "disponible": "si",
-   "cantidad": 5.925
+   "cantidad": 5.725
   },
   {
    "articulo": "1421",
@@ -4360,7 +4360,7 @@
    "precio_minorista": 28000.0,
    "precio_mayorista": 23900.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "2425",
