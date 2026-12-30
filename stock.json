@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-30T12:59:23",
+ "actualizado": "2026-12-30T13:05:25",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 620,
- "sin_stock": 77,
+ "sin_stock": 78,
  "items": [
   {
    "articulo": "2265",
@@ -1588,7 +1588,7 @@
    "precio_minorista": 26570.0,
    "precio_mayorista": 23350.0,
    "disponible": "si",
-   "cantidad": 2.0
+   "cantidad": 1.0
   },
   {
    "articulo": "2114",
@@ -5178,8 +5178,8 @@
    "rubro": "SUPLEMENTOS",
    "precio_minorista": 25420.0,
    "precio_mayorista": 22340.0,
-   "disponible": "si",
-   "cantidad": 1.0
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "1634",
