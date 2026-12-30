@@ -1,6 +1,6 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2026-12-30T16:56:23",
+ "actualizado": "2026-12-30T17:17:23",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 620,
@@ -850,7 +850,7 @@
    "precio_minorista": 50310.0,
    "precio_mayorista": 42910.0,
    "disponible": "si",
-   "cantidad": 3.35
+   "cantidad": 3.25
   },
   {
    "articulo": "2003",
@@ -1246,7 +1246,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 11.23
+   "cantidad": 11.13
   },
   {
    "articulo": "5041",
@@ -1417,7 +1417,7 @@
    "precio_minorista": 14530.0,
    "precio_mayorista": 11680.0,
    "disponible": "si",
-   "cantidad": 9.935
+   "cantidad": 9.335
   },
   {
    "articulo": "2076",
@@ -2938,7 +2938,7 @@
    "precio_minorista": 11060.0,
    "precio_mayorista": 8860.0,
    "disponible": "si",
-   "cantidad": 4.24
+   "cantidad": 4.14
   },
   {
    "articulo": "1379",
@@ -3217,7 +3217,7 @@
    "precio_minorista": 17540.0,
    "precio_mayorista": 14960.0,
    "disponible": "si",
-   "cantidad": 1.88
+   "cantidad": 1.6
   },
   {
    "articulo": "2153",
@@ -5116,7 +5116,7 @@
    "precio_minorista": 20370.0,
    "precio_mayorista": 16340.0,
    "disponible": "si",
-   "cantidad": 2.66
+   "cantidad": 2.56
   },
   {
    "articulo": "1627",
@@ -5413,7 +5413,7 @@
    "precio_minorista": 2060.0,
    "precio_mayorista": 1620.0,
    "disponible": "si",
-   "cantidad": 7.0
+   "cantidad": 6.0
   },
   {
    "articulo": "2188",
