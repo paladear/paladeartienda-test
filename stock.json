@@ -1,10 +1,10 @@
 {
  "ayuda": "Stock y precios de Paladear (tienda minorista), al dia desde el sistema de gestion del local. 'disponible' es si/no/sin dato; 'cantidad' esta en la unidad con la que se vende el articulo (kg o unidad) y es null cuando el articulo no lleva control de stock. Los precios ya incluyen IVA, en pesos. 'articulo' es el codigo interno y es la unica clave estable: el nombre puede cambiar. Se actualiza cada pocos minutos; mirar 'actualizado' antes de confiar en el dato.",
- "actualizado": "2027-01-02T13:50:24",
+ "actualizado": "2027-01-02T14:11:35",
  "origen": "E-Pyme sucursal",
  "unidad": "tienda minorista",
  "cantidad_articulos": 620,
- "sin_stock": 81,
+ "sin_stock": 87,
  "items": [
   {
    "articulo": "2265",
@@ -184,7 +184,7 @@
    "precio_minorista": 22430.0,
    "precio_mayorista": 17680.0,
    "disponible": "si",
-   "cantidad": 3.0
+   "cantidad": 2.0
   },
   {
    "articulo": "1012",
@@ -490,7 +490,7 @@
    "precio_minorista": 10540.0,
    "precio_mayorista": 8300.0,
    "disponible": "si",
-   "cantidad": 1.8
+   "cantidad": 1.75
   },
   {
    "articulo": "1100",
@@ -660,8 +660,8 @@
    "rubro": "DULCES, MIEL Y CHOCOLATES",
    "precio_minorista": 38330.0,
    "precio_mayorista": 32690.0,
-   "disponible": "si",
-   "cantidad": 1.265
+   "disponible": "no",
+   "cantidad": -0.005
   },
   {
    "articulo": "1126",
@@ -670,7 +670,7 @@
    "precio_minorista": 18360.0,
    "precio_mayorista": 15680.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "1127",
@@ -679,7 +679,7 @@
    "precio_minorista": 26460.0,
    "precio_mayorista": 22570.0,
    "disponible": "si",
-   "cantidad": 9.67
+   "cantidad": 9.27
   },
   {
    "articulo": "5089",
@@ -733,7 +733,7 @@
    "precio_minorista": 43920.0,
    "precio_mayorista": 37470.0,
    "disponible": "si",
-   "cantidad": 0.78
+   "cantidad": 0.63
   },
   {
    "articulo": "1134",
@@ -742,7 +742,7 @@
    "precio_minorista": 56150.0,
    "precio_mayorista": 44200.0,
    "disponible": "si",
-   "cantidad": 2.255
+   "cantidad": 1.855
   },
   {
    "articulo": "1135",
@@ -1246,7 +1246,7 @@
    "precio_minorista": 23820.0,
    "precio_mayorista": 20930.0,
    "disponible": "si",
-   "cantidad": 8.77
+   "cantidad": 8.355
   },
   {
    "articulo": "5041",
@@ -1345,7 +1345,7 @@
    "precio_minorista": 17840.0,
    "precio_mayorista": 14330.0,
    "disponible": "si",
-   "cantidad": 4.665
+   "cantidad": 4.165
   },
   {
    "articulo": "5013",
@@ -1749,8 +1749,8 @@
    "rubro": "DESHIDRATADOS",
    "precio_minorista": 13760.0,
    "precio_mayorista": 11690.0,
-   "disponible": "si",
-   "cantidad": 0.07
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "2126",
@@ -1786,7 +1786,7 @@
    "precio_minorista": 12220.0,
    "precio_mayorista": 9770.0,
    "disponible": "si",
-   "cantidad": 0.795
+   "cantidad": 0.595
   },
   {
    "articulo": "2400",
@@ -2038,7 +2038,7 @@
    "precio_minorista": 6430.0,
    "precio_mayorista": 5180.0,
    "disponible": "si",
-   "cantidad": 5.555
+   "cantidad": 5.34
   },
   {
    "articulo": "1954",
@@ -2271,8 +2271,8 @@
    "rubro": "CEREALES",
    "precio_minorista": 25300.0,
    "precio_mayorista": 19930.0,
-   "disponible": "si",
-   "cantidad": 0.85
+   "disponible": "no",
+   "cantidad": -0.0
   },
   {
    "articulo": "1286",
@@ -2902,7 +2902,7 @@
    "precio_minorista": 10260.0,
    "precio_mayorista": 8210.0,
    "disponible": "si",
-   "cantidad": 0.6
+   "cantidad": 0.4
   },
   {
    "articulo": "2317",
@@ -2928,8 +2928,8 @@
    "rubro": "DULCES, MIEL Y CHOCOLATES",
    "precio_minorista": 26290.0,
    "precio_mayorista": 22420.0,
-   "disponible": "si",
-   "cantidad": 1.92
+   "disponible": "no",
+   "cantidad": 0.0
   },
   {
    "articulo": "1378",
@@ -2956,7 +2956,7 @@
    "precio_minorista": 6590.0,
    "precio_mayorista": 5290.0,
    "disponible": "si",
-   "cantidad": 9.09
+   "cantidad": 8.09
   },
   {
    "articulo": "1381",
@@ -3028,7 +3028,7 @@
    "precio_minorista": 71200.0,
    "precio_mayorista": 56960.0,
    "disponible": "si",
-   "cantidad": 2.625
+   "cantidad": 2.575
   },
   {
    "articulo": "2096",
@@ -3487,7 +3487,7 @@
    "precio_minorista": 18700.0,
    "precio_mayorista": 15970.0,
    "disponible": "si",
-   "cantidad": 4.0
+   "cantidad": 3.0
   },
   {
    "articulo": "2228",
@@ -3532,7 +3532,7 @@
    "precio_minorista": 12400.0,
    "precio_mayorista": 9990.0,
    "disponible": "si",
-   "cantidad": 3.3
+   "cantidad": 2.9
   },
   {
    "articulo": "1429",
@@ -3721,7 +3721,7 @@
    "precio_minorista": 21670.0,
    "precio_mayorista": 17730.0,
    "disponible": "si",
-   "cantidad": 12.945
+   "cantidad": 12.335
   },
   {
    "articulo": "1450",
@@ -3819,8 +3819,8 @@
    "rubro": "DULCES, MIEL Y CHOCOLATES",
    "precio_minorista": 32050.0,
    "precio_mayorista": 27360.0,
-   "disponible": "si",
-   "cantidad": 1.585
+   "disponible": "no",
+   "cantidad": -0.065
   },
   {
    "articulo": "2440",
@@ -3829,7 +3829,7 @@
    "precio_minorista": 2800.0,
    "precio_mayorista": 2260.0,
    "disponible": "si",
-   "cantidad": 10.4
+   "cantidad": 9.9
   },
   {
    "articulo": "4456",
@@ -3838,7 +3838,7 @@
    "precio_minorista": 9540.0,
    "precio_mayorista": 8380.0,
    "disponible": "si",
-   "cantidad": 2.575
+   "cantidad": 2.265
   },
   {
    "articulo": "1955",
@@ -3856,7 +3856,7 @@
    "precio_minorista": 10790.0,
    "precio_mayorista": 8680.0,
    "disponible": "si",
-   "cantidad": 8.24
+   "cantidad": 7.82
   },
   {
    "articulo": "2374",
@@ -4450,7 +4450,7 @@
    "precio_minorista": 62610.0,
    "precio_mayorista": 50110.0,
    "disponible": "si",
-   "cantidad": 2.885
+   "cantidad": 2.835
   },
   {
    "articulo": "2413",
@@ -4855,7 +4855,7 @@
    "precio_minorista": 7400.0,
    "precio_mayorista": 5970.0,
    "disponible": "si",
-   "cantidad": 6.59
+   "cantidad": 6.39
   },
   {
    "articulo": "1585",
@@ -4899,8 +4899,8 @@
    "rubro": "HARINAS",
    "precio_minorista": 4430.0,
    "precio_mayorista": 3810.0,
-   "disponible": "si",
-   "cantidad": 0.1
+   "disponible": "no",
+   "cantidad": -0.0
   },
   {
    "articulo": "2036",
